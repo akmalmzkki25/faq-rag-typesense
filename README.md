@@ -194,3 +194,7 @@ All settings are read from environment variables or `.env`.
 - `google-generativeai` is Google's legacy Python SDK; moving to `google-genai` would be the next upgrade.
 - `notebook/preprocessing.ipynb` expects the raw scraped JSON files in `notebook/dataset/`, which are not included. Its output, `data/faq_dataset.json`, is.
 - There is no automated test suite yet.
+
+## License
+
+[MIT](LICENSE)
