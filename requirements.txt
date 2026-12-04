@@ -1,0 +1,21 @@
+# API
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# Search and generation
+typesense==0.18.0
+google-generativeai==0.3.2
+
+# Query preprocessing and embeddings (loaded lazily; needed for indexing and vector/hybrid search)
+Sastrawi==1.0.1
+keybert>=0.8
+sentence-transformers>=3.0
+# Required by jinaai/jina-embeddings-v4 remote code
+transformers>=4.52.0
+torch>=2.6.0
+peft>=0.15.2
+torchvision
+pillow

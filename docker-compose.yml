@@ -1,0 +1,12 @@
+services:
+  typesense:
+    image: typesense/typesense:0.25.1
+    container_name: faq-rag-typesense
+    ports:
+      - "${TYPESENSE_PORT:-8108}:8108"
+    volumes:
+      - typesense_data:/data
+    command: --data-dir /data --api-key=${TYPESENSE_API_KEY:?set TYPESENSE_API_KEY in .env} --enable-cors
+
+volumes:
+  typesense_data:

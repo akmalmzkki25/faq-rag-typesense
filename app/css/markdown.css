@@ -1,0 +1,224 @@
+/* Markdown Styles */
+.markdown-content {
+    line-height: 1.6;
+}
+
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3,
+.markdown-content h4,
+.markdown-content h5,
+.markdown-content h6 {
+    margin-top: 1em;
+    margin-bottom: 0.5em;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.markdown-content h1 {
+    font-size: 1.8em;
+    border-bottom: 2px solid #4facfe;
+    padding-bottom: 0.3em;
+}
+
+.markdown-content h2 {
+    font-size: 1.5em;
+    color: #4facfe;
+}
+
+.markdown-content h3 {
+    font-size: 1.3em;
+    color: #5a6c7d;
+}
+
+.markdown-content h4,
+.markdown-content h5,
+.markdown-content h6 {
+    font-size: 1.1em;
+    color: #6c757d;
+}
+
+.markdown-content p {
+    margin-bottom: 1em;
+    color: #495057;
+}
+
+.markdown-content ul,
+.markdown-content ol {
+    margin-bottom: 1em;
+    padding-left: 2em;
+}
+
+.markdown-content li {
+    margin-bottom: 0.3em;
+    color: #495057;
+}
+
+.markdown-content ul li {
+    list-style-type: disc;
+}
+
+.markdown-content ol li {
+    list-style-type: decimal;
+}
+
+.markdown-content blockquote {
+    margin: 1em 0;
+    padding: 0.5em 1em;
+    border-left: 4px solid #4facfe;
+    background-color: #f8f9fa;
+    font-style: italic;
+    color: #6c757d;
+}
+
+.markdown-content code {
+    background-color: #f1f3f4;
+    padding: 0.2em 0.4em;
+    border-radius: 3px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.9em;
+    color: #e83e8c;
+}
+
+.markdown-content pre {
+    background-color: #2d3748;
+    color: #e2e8f0;
+    padding: 1em;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 1em 0;
+}
+
+.markdown-content pre code {
+    background-color: transparent;
+    padding: 0;
+    color: inherit;
+    font-size: 0.9em;
+}
+
+.markdown-content table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+    font-size: 0.9em;
+}
+
+.markdown-content th,
+.markdown-content td {
+    border: 1px solid #dee2e6;
+    padding: 0.5em;
+    text-align: left;
+}
+
+.markdown-content th {
+    background-color: #4facfe;
+    color: white;
+    font-weight: 600;
+}
+
+.markdown-content tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.markdown-content a {
+    color: #4facfe;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.markdown-content a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+
+.markdown-content strong,
+.markdown-content b {
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.markdown-content em,
+.markdown-content i {
+    font-style: italic;
+    color: #6c757d;
+}
+
+.markdown-content hr {
+    border: none;
+    height: 2px;
+    background: linear-gradient(90deg, #4facfe, #00f2fe);
+    margin: 2em 0;
+    border-radius: 2px;
+}
+
+.markdown-content img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin: 0.5em 0;
+}
+
+/* Checkbox lists */
+.markdown-content input[type="checkbox"] {
+    margin-right: 0.5em;
+}
+
+.markdown-content li input[type="checkbox"] {
+    margin-left: -1.5em;
+    margin-right: 0.5em;
+}
+
+/* Highlight for mentions or special text */
+.markdown-content mark {
+    background-color: #fff3cd;
+    padding: 0.1em 0.2em;
+    border-radius: 2px;
+}
+
+/* Code syntax highlighting (basic) */
+.markdown-content .hljs-keyword {
+    color: #d73a49;
+}
+
+.markdown-content .hljs-string {
+    color: #032f62;
+}
+
+.markdown-content .hljs-comment {
+    color: #6a737d;
+    font-style: italic;
+}
+
+.markdown-content .hljs-number {
+    color: #005cc5;
+}
+
+.markdown-content .hljs-function {
+    color: #6f42c1;
+}
+
+/* Special styling for FAQ context */
+.faq-answer .markdown-content {
+    font-size: 0.95em;
+}
+
+.faq-question .markdown-content {
+    font-weight: 600;
+    color: #4facfe;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+    .markdown-content {
+        font-size: 0.9em;
+    }
+    
+    .markdown-content table {
+        font-size: 0.8em;
+    }
+    
+    .markdown-content pre {
+        padding: 0.5em;
+        font-size: 0.8em;
+    }
+}

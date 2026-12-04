@@ -1,0 +1,3012 @@
+[
+  {
+    "question":"Di mana ada lokasi Rumah Sakit Siloam?",
+    "answer":"Ada 41 Rumah Sakit modern yang terdiri dari 14 Rumah Sakit di Jabodetabek dan 27 rumah sakit yang tersebar di Jawa, Sumatera, Kalimantan, Sulawesi, serta Bali dan Nusa Tenggara.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa jenis kamar rawat inap yang tersedia?",
+    "answer":"Siloam Hospitals menawarkan banyak pilihan jenis kamar rawat inap. Silahkan pilih rumah sakit yang akan Anda kunjungi untuk mengetahui jenis kamar rawat inap yang ditawarkan di setiap unit.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa standar keamanan suplai darah yang diambil di rumah sakit?",
+    "answer":"Untuk memastikan keamanan dan kualitas suplai darah, kami secara eksklusif menerima darah dari Palang Merah Indonesia.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Fasilitas apa yang dimiliki pusat keunggulan Rumah Sakit?",
+    "answer":"Kardiologi: Di Cardiac Center kami terdapat Unit Perawatan Jantung (CCU) yang berfokus pada perawatan pasien setelah serangan jantung atau operasi jantung, CT-Scan multi-irisan, Ekokardiografi, Elektrokardiogram (ECG), Pengobatan nuklir, Cath Lab, dan lainnya. Ilmu Saraf: Pusat Ilmu Saraf Siloam menawarkan perawatan lanjutan untuk operasi stereotaktik radiasi menggunakan pisau Gamma dan perawatan untuk Hydrocephalus. Onkologi:Pusat onkologi kami menawarkan perawatan seperti operasi radio pisau gamma, kedokteran nuklir dengan PET-CT dan SPECT-CT Scan, terapi radiasi dengan Rapid Arc Linear Accelerator (LINAC), terapi radionuklida, dan lainnya. Ortopedi: Pusat Keunggulan Siloam dalam Ortopedi menyediakan diagnosis, perawatan, dan rehabilitasi ahli untuk gangguan tulang, sendi, atau jaringan ikat. Meliputi pencegahan patah tulang osteoporosis, Bone Mass Densitometry danFrax, diagnosa cedera atau penyakit kompleks, CT Scan 2D\/3D, 1,5 Tesla dan 3 Tesla MRI, artroplasti revisi kompleks di pinggul dan lutut, replacementsurgery, bedah invasif minimal, pusat rehabilitasi lengkap, dan lainnya. Urologi: Layanan medis di Pusat Urologi kami meliputi operasi laser lampu hijau, Extra Corporeal Shock Wave Lithotripsy (ESWL), rekonstruksi urologi, vasektomi, dan lainnya. Keadaan Darurat: Pusat Darurat dan Trauma Siloam menyediakan perawatan medis darurat berkualitas tinggi, termasuk spesialis yang bisa dipanggil 24 jam, layanan diagnostik (X-ray, CT Scan, MRI) berdekatan dengan Unit Gawat Darurat, layanan darurat khusus seperti perawatan kardiovaskular akut, manajemen stroke akut, bedah saraf, bedah ortopedi, layanandarurat anak, perawatan trauma, serta ambulans darat dan udara lengkap.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa standar kualitas yang dipatuhi oleh Siloam Hospitals?",
+    "answer":"Siloam Hospitals mematuhi standar kualitas dari Akreditasi Internasional Komisi Bersama, Penelitian Berkualitas Masyarakat Eropa, Komisi Akreditasi Rumah Sakit, Keselamatan Pasien Asia, Frost & Sullivan. NOTE: Standar yang disebutkan hanya berlaku untuk beberapa Siloam Hospitals",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Metode pembayaran apa yang tersedia di Siloam Hospitals?",
+    "answer":"Saat ini, kami menerima uang tunai dan sebagian besar kartu debit\/kredit. ATM tersedia di semua Siloam Hospitals.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Fasilitas apa yang disediakan di dalam kamar?",
+    "answer":"Fasilitas yang disediakan berbeda-beda sesuai dengan jenis kamar dan rumah sakit. Umumnya, setiap kamar mempunyai kulkas mini, televisi, telepon, piyama untuk pasien, selimut, perlengkapan mandi, dan tisu. Mohon menghubungi perwakilan perawatan kami untuk mengetahui fasilitas khusus yang Anda butuhkan di kamar Anda.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah merokok diperbolehkan di area rumah sakit?",
+    "answer":"Untuk memastikan lingkungan yang sehat bagi pasien kami, kami melarang aksi merokok di area rumah sakit.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Berapa banyak pasien yang dirawat Siloam Hospitals setiap tahun?",
+    "answer":"Saat ini, 41 Rumah Sakit Siloam melayani lebih dari 2,5 juta pasien setiap tahun.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah rumah sakit Siloam menawarkan perkiraan biaya perawatan?",
+    "answer":"Ya, Anda dapat menanyakan kepada staff registrasi kami untuk mendapatkan perkiraan biaya sebelum perawatan Anda. Harap dicatat bahwa ada kemungkinan bahwa perkiraan biaya yang diberikan berbeda dari biaya akhir.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Jenis asuransi kesehatan apa saja yang diterima di Siloam Hospitals?",
+    "answer":"Kami menerima sebagian besar perusahaan asuransi kesehatan besar, baik lokal maupun internasional. Untuk daftar detailnya, mohon menghubungi Rumah Sakit kami.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana jika dokter pilihan saya tidak tersedia?",
+    "answer":"Jika dokter pilihan Anda tidak tersedia, Anda dapat memilih untuk menemui spesialis lain di rumah sakit atau menjadwalkan janji untuk kunjungan berikutnya.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Saya tidak fasih berbahasa Indonesia. Bagaimana cara berkomunikasi dengan dokter?",
+    "answer":"Sebagian besar dokter kami memiliki kemampuan berkomunikasi secara bilingual dan dapat berkomunikasi dalam bahasa Inggris. Selain itu, kami menyediakan juru bahasa Korea di Siloam Hospitals Lippo Village. Anda juga dapat menemukan spesialis Jepang di J-Clinic yang berlokasi di MRCCC Siloam Hospitals dan Siloam Hospitals Cikarang.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Barang apa saja yang perlu saya bawa ke Siloam Hospital?",
+    "answer":"Kartu atau polis asuransi kesehatan Anda (jika ada), Formulir rujukan dari dokter Anda (jika diminta oleh operator asuransi Anda),Identifikasi pribadi Anda yang dikeluarkan pemerintah, termasuk paspor, kartu identitas tempat tinggal, atau SIM, Catatan medis Anda, sinar-X, atau hasil tes sebelumnya (jika diminta)",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah saya perlu membuat janji untuk bertemu dengan spesialis?",
+    "answer":"Ya, Anda disarankan untuk membuat janji terlebih dahulu untuk menghindari waktu tunggu yang lama dan memastikan bahwa spesialis yang akan Anda kunjungi tersedia.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Pada jam berapa pengunjung diperbolehkan untuk mengunjungi pasien?",
+    "answer":"Jam kunjungan bervariasi tergantung pada rumah sakit Siloam yang Anda kunjungi. Untuk mengetahui jam kunjungan spesifik dari rumahsakit yang akan Anda kunjungi, Anda dapat mengunjungi situs web resmi kami dan memilih rumah sakit yang relevan atau hubungi saluran bantuan kami.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah saya boleh memberikan bunga atau hadiah kepada pasien di Siloam Hospital?",
+    "answer":"Secara umum, Hadiah boleh diberikan ke pasien di semua rumah sakit. Namun, bunga tidak diperbolehkan untuk pasien di Intensive Care Unit (ICU). Mohon menghubungi rumah sakit untuk memeriksa apakah bunga atau hadiah yang Anda bawa dapat mempengaruhi kesehatan pasien kami, karena beberapa pasien mungkin memiliki reaksi alergi terhadap barang-barang tertentu.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana saya bisa menghubungi pasien di Unit Perawatan Intensif?",
+    "answer":"Karena telepon tidak disediakan untuk pasien di Intensive Care Unit (ICU), silakan hubungi kerabat pasien untuk meninggalkan pesan.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah Anda memiliki daftar hotel dekat Rumah Sakit Siloam?",
+    "answer":"Kami telah menyediakan beberapa daftar hotel untuk kenyamanan Anda. Mohon memilih Rumah Sakit Siloam yang Anda ingin kunjungi sebelum mengakses daftar. Harap dicatat bahwa Siloam Hospitals tidak terhubung dengan hotel dengan cara apa pun. Akomodasi yang tercantum adalah saran berdasarkan kedekatannya dan bukan rekomendasi.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah tamu diizinkan untuk berkunjung setelah jam kerja?",
+    "answer":"Dalam beberapa kasus, tamu tidak diizinkan untuk berkunjung setelah jam menjenguk untuk memastikan pemulihan kesehatan pasien. Namun, pengecualian diperbolehkan dalam beberapa kasus.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah anak-anak diperbolehkan mengunjungi pasien di Siloam Hospitals?",
+    "answer":"Anak-anak diperbolehkan menjenguk pasien di Siloam Hospitals selama didampingi oleh orang dewasa. Di beberapa area di mana anak-anak dilarang masuk, pengecualian mungkin berlaku berdasarkan basis kasus per kasus. Silakan periksa dengan staff rumah sakit kami.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Dokumen apa saja yang harus saya bawa saat ingin mengambil medical report\/formulir asuransi\/dokumen medis?",
+    "answer":"Anda perlu membawa dokumen-dokumen berikut: ID Anda yang dikeluarkan pemerintah seperti paspor, kartu identitas tempat tinggal, Izin Tinggal Indonesia (KITAS) atau SIM, Kartu Asuransi Kesehatan Anda (jika ada)",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana cara saya meminta informasi medis saya?",
+    "answer":"Anda dapat meminta informasi medis Anda dari dokter Anda ataudi Rumah Sakit tempat rekam medisa Anda berada.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana saya bisa mendapatkan salinan rekam medis saya untuk diri saya sendiri atau untuk dikirimkan kepada orang lain selain diri saya sendiri, seperti dokter, pengacara, perusahaan asuransi atau orang lain?",
+    "answer":"Karena masalah kerahasiaan, Anda harus datang sendiri untuk mendapatkan salinan rekam medis Anda. Anda kemudian dapat mengirimkannya ke orang atau entitas yang ditunjuk.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Jam buka MCU \/ Medical Check Up?",
+    "answer":"Jam operasional MCU \/ Medical Check Up adalah hari Senin-Sabtu pukul 07.00 - 14.00 waktu setempat (Kecuali MCU \/ Medical Check Up di Siloam ASRI tidak beroperasional di hari Sabtu).",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah MCU \/ Medical Check Up perlu melakukan puasa?",
+    "answer":"Tindakan puasa dilakukan tergantung pada item MCU \/ Medical Check Up yang dipilih. (Tidak semua paket MCU \/ Medical Check Up memerlukan puasa).",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Berapa lama waktu yang dibutuhkan untuk MCU \/ Medical Check Up tes?",
+    "answer":"Lama waktu yang dibutuhkan untuk menjalankan MCU \/ Medical Check Up sekitar 2-6 jam tergantung dari jenis paket pemeriksaan yang dijalankan.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa rekomendasi paket MCU \/ Medical Check Up terlengkap saat ini?",
+    "answer":"Siloam menyediakan paket pemeriksaan MCU \/ Medical Check Up yang beragam. Anda dapat menggunakan fitur cek berdasarkan gejala padawebsite kami untuk mengetahui rekomendasi paket yang paling sesuai untuk Anda. Untuk informasi lebih lanjut, silahkan kunjungi website kami siloamhospitals.com\/mcu.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah saya bisa melakukan MCU \/ Medical Check Up di semua Siloam?",
+    "answer":"Seluruh cabang RS Siloam melayani Medical Check Up. Untuk ketersediaan paket medical check up, dapat mengunjungi www.siloamhospitals.com\/mcu.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana cara mendaftar MCU \/ Medical Check Up?",
+    "answer":"Pendaftaran MCU \/ Medical Check Up dapat dilakukan melalui Website https:\/\/www.siloamhospitals.com\/MCU, melalui menu 'Medical Check Up' di aplikasi MySiloam, melalui Contact Center dengan menghubungi nomor 1-500-911 atau via WhatsApp Siloam Hospitals dengan ketik 'Live Agent'.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa yang perlu dibawa ketika melakukan MCU \/ Medical Check Up?",
+    "answer":"Anda perlu membawa Kartu Identitas dan diharapkan untuk tidak membawa perhiasan apabila paket MCU \/ Medical Check Up yang Anda pilih memerlukan tindakan Rontgen \/ Radiologi.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa bedanya mendaftar MCU \/ Medical Check Up lewat website atau aplikasi dengan lewat telepon\/datang langsung?",
+    "answer":"Pendaftaran online akan mempercepat proses registrasi dan waktu antrian di Front Office karena proses pembayaran sudah dilakukan. Selain itu, Anda dapat memilih paket yang sesuai dengan kebutuhan ataupun kondisi kesehatan Anda serta mendapatkan berbagai penawaran spesial yang hanya berlaku di website dan aplikasi",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa saja metode pembayaran pada pendaftaran MCU \/ Medical Check Up?",
+    "answer":"Pendaftaran MCU \/ Medical Check Up melalui Pembayaran pada pendaftaran MCU \/ Medical Check Up dapat dilakukan dengan transfer ke rekening Bank, Credit Card, dan pembayaran cash pada saat melakukan registrasi.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Hasil apa yang saya dapatkan setelah tes MCU \/ Medical Check Up di Siloam?",
+    "answer":"Laporan Hasil MCU \/ Medical Check Up diberikan dalam bentuk softcopy melalui portal pasien aplikasi MySiloam ataupun hardcopy jikadiperlukan. Anda juga akan mendapatkan 1x sesi pembacaan hasil dengan dokter MCU \/ Medical Check Up kami yang dapat dijadwalkan setelah menerima hasil lengkap.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Berapa lama hasil dari MCU \/ Medical Check Up tes?",
+    "answer":"Hasil MCU \/ Medical Check Up akan tersedia dalam waktu 1 hari setelah seluruh rangkaian pemeriksaan selesai, kecuali pemeriksaan tertentu yang memerlukan waktu pengerjaan yang lebih lama (contoh: papsmear, biopsi, kultur, dsb).",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa saja yang harus saya lakukan sebelum datang ke MCU \/ Medical Check Up (persiapan yang perlu saya lakukan)?",
+    "answer":"Mengisi formulir prapemeriksaan secara online. Untuk pemeriksaan kolesterol dan gula diperlukan puasa 10-12 jam, tetap minum air putih selama berpuasa. Untuk persiapan lebih spesifik, silahkan kunjungi www.siloamhospitals.com atau klik tombol panduan persiapan pada email konfirmasi pemesanan Anda.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa itu Siloam at Home? Apakah Siloam memberikan layanan kesehatan di rumah atau Homecare?",
+    "answer":"Siloam at Home adalah salah satu layanan Homecare terintegrasi dari rumah sakit Siloam yang memberikan perawatan di tempat tinggal pasien.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Layanan Siloam at Home apa saja yang diberikan oleh Siloam?",
+    "answer":"Layanan Siloam at Home antara lain kunjungan perawat, kunjungan dokter umum, vaksin, perawatan luka, pemeriksaan laboratorium, dan lain-lain.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana cara melakukan pemesanan layanan Siloam at Home?",
+    "answer":"Untuk mengetahui informasi lebih lanjut atau melakukan pemesanan layanan Siloam at Home, Anda dapat mengunjungi https:\/\/www.siloamhospitals.com\/siloam-at-home atau langsung menghubungi nomor WhatsApp reservasi Siloam at Home di +628111950181.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa saja metode pembayaran yang saya bisa gunakan untuk Siloam at Home?",
+    "answer":"Saat ini, metode pembayaran yang kami terima adalah kartu kredit atau debit (Visa dan Mastercard), OVO, Virtual Account, dan Bank Transfer.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah Siloam at Home memfasilitasi layanan perawat tinggal di rumah pasien?",
+    "answer":"Siloam at Home juga melayani kebutuhan layanan perawat di rumah pasien yang tentunya tetap terintegrasi dengan Rumah Sakit.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Gimana caranya untuk buka atau aktivasi rekam medis?",
+    "answer":"Rekam Medis dapat diakses di aplikasi MySiloam. Pendaftaran dengan data KTP diperlukan demi menjaga keamanan & privasi pasien.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Data apa saja yang tersedia di menu rekam medis di aplikasi MySiloam?",
+    "answer":"Data Rekam Medis yang diperlihatkan adalah data kunjungan rawat jalan: 1. Tindakan & hasil laboratorium. 2. Riwayat kunjungan (RS,Dokter, Tanggal). 3. Daftar obat terbeli dengan cara pakainya. 4. Monitor tes Gula Darah (HbA1c). 5. Monitor pertumbuhan anak dan daftar vaksin anak.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Data apa saja yang tersedia untuk rawat inap?",
+    "answer":"Data yang diperlihatkan di rawat inap adalah sebagai berikut: Riwayat kunjungan (tanggal, ke RS mana, ke dokter siapa), tindakan &hasil laboratorium, Monitor biaya RS, Monitor perjalanan rawat inap.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Asuransi apa saja yang bekerja sama dengan Siloam?",
+    "answer":"Siloam Hospitals Group memastikan untuk terus memfasilitasi jaringan kerjasama termasuk dengan rekanan asuransi dalam negeri atau pun luar negeri. Untuk lebih detail, pastikan Anda melakukan konfirmasi kepada pihak asuransi mengenai jaringan dan ketentuan yang berlaku pada polis penjaminan Anda. Anda juga dapat menghubungi Rumah Sakit Siloam yang Anda tuju untuk menanyakan detail terkait hal ini.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa yang harus dilakukan jika asuransi tidak bekerja sama dengan rumah sakit?",
+    "answer":"Jika asuransi tidak bekerja sama, maka sistem pembayaran akan dilakukan dengan sistem reimburse. Kami pastikan dokumen pendukung yang dibutuhkan untuk reimburse diberikan kepada pasien.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana alur dalam membayar dengan asuransi?",
+    "answer":"Pastikan Anda selalu membawa kartu atau identifikasi asuransi yang masih berlaku. Siloam Hospitals Group menyediakan konter-konterkhusus untuk pelayanan pasien dengan penjaminan asuransi. Siloam Hospitals Group akan melakukan konfirmasi kepada pihak penjamin mengenai ketentuan detail pada polis. Setelah semua konfirmasi internal selesai, kami akan memberikan informasi mengenai penjaminan yang diberikan oleh asuransi.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Berapa lama waktu untuk pasien untuk mengurus asuransi sebelum konsultasi dengan dokter?",
+    "answer":"Ketentuan durasi konfirmasi dapat beragam mengingat jenis dan isi ketentuan polis tiap pasien yang berbeda. Standar waktu verifikasi adalah sekitar 30 menit hingga 1 jam, sementara waktu pasien bisa melakukan prosesi pengobatan di poli yang dituju.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa saja yang harus dipersiapkan saat mendaftar ke rumah sakit menggunakan asuransi?",
+    "answer":"Kartu asuransi dan KTP atau kartu identifikasi diri Anda.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Data apa yang dibutuhkan saat menggunakan BPJS di Siloam Hospitals?",
+    "answer":"Apabila Anda ingin menggunakan BPJS Kesehatan di Siloam Hospitals untuk pertama kali, maka diharapkan membawa\/menunjukkan Surat rujukan, Kartu BPJS yang aktif, KTP, Kartu Keluarga, dan mengisi data diri pasien baru di front office. Apabila sebelumnya sudah pernah berobat di Siloam dan memerlukan kontrol atau rujukan internal, pasien harus membawa dokumen yang tertera di atas beserta Surat Kontrol atau Surat Rujukan Internal.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah kondisi gawat darurat memerlukan Surat Rujukan dari Puskesmas\/Klinik seperti mendaftar rawat jalan?",
+    "answer":"Tidak, kondisi gawat darurat tidak membutuhkan Surat Rujukan dari Puskesmas\/Klinik. Pasien dapat langsung mengunjungi instalasi gawat darurat selama dalam kondisi gawat darurat.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah Sakit Siloam mana saja yang menerima pasien BPJS?",
+    "answer":"Pelayanan BPJS Kesehatan ada pada Siloam Hospitals Lippo Village, MRCCC Siloam Hospitals Semanggi, Siloam Hospitals Cinere, SiloamHospitals Kelapa Dua, Siloam Hospitals Syubbanul Wathon, Siloam Hospitals Buton, Siloam Hospitals Balikpapan, Siloam Hospitals Cirebon, Siloam Hospitals Bekasi Sepanjang Jaya, Siloam Hospitals Bekasi Timur, Siloam Hospitals Sentosa, Siloam Hospitals Yogyakarta, Siloam Hospitals Surabaya, Siloam Hospitals Denpasar, Siloam Hospitals Jambi, Siloam Hospitals Jember, Siloam Hospitals Kupang, Siloam Hospitals Labuan Bajo, Siloam Hospitals Lippo Cikarang, Siloam Hospitals Lubuk Linggau, Siloam Hospitals Makassar, Siloam Hospitals Manado, Siloam Hospitals Palembang, Siloam Hospitals Purwakarta, Siloam Hospitals Bangka Belitung, Siloam Hospitals Ambon, Siloam Hospitals Paal Dua, Siloam Hospitals Palangkaraya.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah saya bisa daftar BPJS di hari H?",
+    "answer":"Bisa, hanya dengan membawa KTP\/Kartu BPJS\/Kartu Keluarga serta surat rujukan. Silakan ke Siloam Hospitals terdekat untuk reservasiterlebih dahulu. Jika jadwal dokter pada hari pendaftaran sudah penuh, maka akan dijadwalkan pada hari berikutnya.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Jam operasional untuk konsultasi BPJS?",
+    "answer":"Jadwal operasional untuk pasien BPJS Kesehatan berbeda tergantung Siloam rumah sakit tertentu. Pasien disarankan untuk melakukan pendaftaran sebelum hari H kedatangan atau pada pagi harinya. Untuk jadwal pasti, dapat langsung menghubungi nomor kontak Rumah Sakit Siloam Hospitals yang dituju atau menghubungi contact center kami di 1-500-181.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana cara melakukan reschedule appointment apabila saya sudah melakukan pendaftaran via website?",
+    "answer":"Anda dapat melakukan cancel appointment dan melakukan booking ulang di tanggal yang diinginkan, atau dapat menghubungi\/mendatangi Rumah Sakit yang ingin dituju.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Berapa lama masa berlaku Surat Rujukan yang diterbitkan Puskesmas\/Klinik untuk berobat ke Rumah Sakit?",
+    "answer":"Surat rujukan BPJS dari FKTP dapat berlaku selama 3 bulan atau 90 hari setelah surat tersebut diterbitkan.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana cara membuat appointment\/ mendaftar untuk antrian untuk BPJS?",
+    "answer":"Anda dapat melakukan appointment melalui https:\/\/www.siloamhospitals.com\/bpjs\/. Jika RS yang dituju tidak ada di website, maka Anda dapat langsung menghubungi Rumah Sakit yang ingin dituju.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana cara mendapatkan surat rujukan untuk diperiksa oleh RS Siloam?",
+    "answer":"Surat rujukan didapatkan dengan cara mengunjungi fasilitas kesehatan seperti puskesmas\/klinik terdekat. Surat rujukan online akan dibuat oleh pihak puskesmas\/klinik apabila Anda perlu dirujuk ke rumah sakit (membutuhkan penanganan lanjutan).",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Dimana saya dapat membeli produk laboratorium \/ radiologi secara online?",
+    "answer":"Anda dapat membeli produk radiologi dan laboratorium melalui website https:\/\/www.siloamhospitals.com pada menu 'Cek Radiologi' atau 'Cek Laboratorium' dan juga melalui MySiloam app.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Produk yang saya cari tidak ada di website",
+    "answer":"Saat ini memang hanya ada produk tertentu di website. Untuk mengetahui apakah produk yang Anda cari ada di rumah sakit tertentu, Anda dapat langsung menghubungi contact center 1500-181.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Ketersediaan prosedur pada rumah sakit",
+    "answer":"Anda dapat langsung mengecek pada website \/ aplikasi MySiloam untuk ketersediaan dari masing-masing prosedur di rumah sakit. Jika informasi yang Anda butuhkan tidak tersedia di website \/ aplikasi MySiloam, Anda dapat langsung menghubungi contact center 1500-181.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah memerlukan surat rujukan dari dokter untuk melakukan pembelian tes laboratorium dan radiolog?",
+    "answer":"Anda tetap dapat melakukan pembelian di website \/ aplikasi MySiloam tanpa surat rujukan. Jika telah memiliki surat rujukan, mohon unggah surat rujukan di website \/ aplikasi MySiloam dan membawa surat pada hari pemeriksaan.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Jam operasional radiologi?",
+    "answer":"Radiologi akan tersedia 24 jam untuk emergency, namun untuk pasien reguler akan menyesuaikan informasi jam operasional masing-masing unit Rumah Sakit yang tertera pada website.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Jam operasional laboratorium?",
+    "answer":"Laboratorium akan tersedia 24 jam untuk emergency, namun untuk pasien reguler akan menyesuaikan informasi jam operasional masing-masing unit Rumah Sakit yang tertera pada website.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Dimanakah lokasi radiologi\/laboratorium?",
+    "answer":"Lokasi tes laboratorium atau radiologi akan berbeda di setiap unit dan bisa langsung mengacu kepada petunjuk yang ada di rumah sakit.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Cara pembayaran radiologi\/laboratorium?",
+    "answer":"Untuk saat ini pembayaran laboratorium \/ radiologi dapat dilkukan melalui QRIS, Bank Transfer & Virtual Account, dan Kartu Debit\/Kredit.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Cara pemesanan radiologi\/laboratorium?",
+    "answer":"Pemesanan bisa dilakukan melalui website atau MySiloam App dengan memilih menu 'Cek Laboratorium' atau 'CekRadiologi'. Pemesanan dapat dilakukan dengan memilih item pemeriksaan yang ingin dilakukan dan melengkapi data diri, tanggal yang dipilih, dan waktu.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana cara melakukan pemesanan Video Call Spesialis\/Telekonsultasi?",
+    "answer":"1. Install aplikasi MySiloam di Google playstore atau AppStore. 2. Buka aplikasi MySiloam kemudian login akun Anda. 3. Silahkan pilih menu Video Call Spesialis atau Chat Dokter 24 Jam.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Berapa lama durasi Video Call Spesialis\/Telekonsultasi?",
+    "answer":"Durasi Video Call Spesialis untuk setiap dokter berbeda sesuai dengan kebijakan masing-masing dokter, dapat Anda lakukan pengecekan pada saat melakukan pemesanan Video Call Spesialis.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa saja yang Dokter bisa lakukan dalam Video Call Spesialis\/Telekonsultasi?",
+    "answer":"Dokter akan melakukan sesi konsultasi dengan pasien melalui aplikasi MySiloam atau link yang diberikan. Setelah konsultasi, dokterdapat memberikan resep yang akan dikonfirmasi oleh pihak farmasi via telp dan akan dikirim ke alamat pasien atau rujukkan lab, radiologi sesuai dengan kebutuhan pasien.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana untuk jam operasional Chat Dokter 24 Jam?",
+    "answer":"Untuk waktu operasional Chat Dokter dapat diakses 24 jam dari hari Senin - Minggu.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa itu aplikasi MySiloam?",
+    "answer":"Aplikasi MySiloam adalah aplikasi mobile untuk membantu pengguna menikmati kemudahan layanan kesehatan yang disediakan oleh Rumah Sakit Siloam. Beberapa fitur yang sudah membantu banyak orang adalah, pembuatan janji temu dokter, pemesanan tes dan layanan kesehatan, emergency, danambulance call.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa itu Secured Booking?",
+    "answer":"Secured Booking adalah pembuatan janji temu dengan metode deposit prabayar. Untuk payer asuransi, transaksi tetap dilaksanakan pasien di Website maupun aplikasi MySiloam, lalu pasien dapat mengajukan formulir pengembalian dana ke pihak Asuransi saat ada di Rumah Sakit.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apakah pasien BPJS dapat melakukan pembuatan janji temu melalui MySiloam?",
+    "answer":"Untuk pasien BPJS yang ingin melakukan pembuatan janji temu, dapat melengkapi data diri melalui link https:\/\/www.siloamhospitals.com\/bpjs.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Siapa CEO Siloam Hospitals?",
+    "answer":"CEO (Chief Executive Officer) Siloam Hospitals adalah Caroline Riady",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Siapa Presiden Komisaris Siloam Hospitals?",
+    "answer":"Presiden Komisaris Siloam Hospitals adalah Yasonna Laoly",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Siapa Presiden Direktur Siloam Hospitals?",
+    "answer":"Presiden Direktur Siloam Hospitals adalah David Utama",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Siapa Ketua Komite Audit Siloam Hospitals?",
+    "answer":"Ketua Komite Audit Siloam Hospitals adalah Toby Hall",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Siapa Ketua Komite Nominasi dan Remunerasi Siloam Hospitals?",
+    "answer":"Ketua Komite Nominasi dan Remunerasi Siloam Hospitals adalah DR. Kartini Syahrir",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Siapa Senior Eksekutif Siloam Hospitals?",
+    "answer":"Senior Eksekutif Siloam Hospitals adalah dr. Hans Lie",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa visi Siloam Hospitals?",
+    "answer":"Kualitas Internasional. Skala. Jangkauan. Belas Kasih Ilahi",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa misi Siloam Hospitals?",
+    "answer":"Destinasi pilihan tepercaya untuk perawatan kesehatan, pendidikan kesehatan, dan penelitian kelas dunia yang holistik.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa nilai Siloam Hospitals?",
+    "answer":"Penatalayanan. Integritas. Belas kasih. Rasa hormat. Inovasi.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah sakit Siloam di Jabodetabek apa saja?",
+    "answer":"Rumah Sakit Siloam di Jabodetabek antara lain Siloam Hospitals Asri, Siloam Hospitals Bekasi Sepanjang Jaya, Siloam Hospitals Bekasi Timur, Siloam Hospitals Bogor, Siloam Hospitals Lippo Cikarang, Siloam Hospitals Cinere, Siloam Hospitals Kebon Jeruk, Siloam Hospitals Kelapa Dua,Siloam Hospitals Lippo Village, Siloam Hospitals Mampang, Siloam Hospitals Sentosa, Siloam Hospitals TB Simatupang, MRCCC Siloam Hospitals Semanggi, Rumah Sakit Umum Siloam Lippo Village, dan Siloam Hospitals Agora.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah sakit Siloam di pulau Jawa apa saja?",
+    "answer":"Rumah Sakit Siloam di pulau Jawa antara lain Siloam Hospitals Jember, Siloam Hospitals Purwakarta, Siloam Hospitals Cirebon, Siloam Hospitals Semarang, Siloam Hospitals Surabaya, Siloam Hospitals Yogyakarta, dan Rumah Sakit Umum Syubbanul Wathon.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah sakit Siloam di pulau Bali dan Nusa Tenggara apa saja?",
+    "answer":"Rumah Sakit Siloam di Bali dan Nusa Tenggara antara lain Siloam Hospitals Denpasar, Siloam Hospitals Kupang, Siloam Hospitals Labuan Bajo, BIMC Kuta, BIMC Nusa Dua, dan Siloam Hospitals Mataram.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah sakit Siloam di pulau Kalimantan apa saja?",
+    "answer":"Rumah Sakit Siloam di Kalimantan antara lain Siloam Hospitals Balikpapan, Siloam Hospitals Banjarmasin, dan Siloam Hospitals Palangka Raya.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah sakit Siloam di pulau Sulawesi apa saja?",
+    "answer":"Rumah Sakit Siloam di Sulawesi antara lain Siloam Hospitals Manado, Siloam Hospitals Paal Dua Manado, Siloam Hospitals Buton, Siloam Hospitals Makassar, dan Siloam Hospitals Ambon.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah sakit Siloam di pulau Sumatera apa saja?",
+    "answer":"Rumah Sakit Siloam di Sumatera antara lain Siloam Hospitals Jambi, Siloam Hospitals Bangka, Siloam Hospitals Palembang, Siloam Hospitals Medan, dan Siloam Hospitals Lubuklinggau.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah sakit Siloam di Jakarta apa saja?",
+    "answer":"Rumah Sakit Siloam di Jakarta antara lain Siloam Hospitals Asri, Siloam Hospitals Kebon Jeruk, Siloam Hospitals Mampang, Siloam Hospitals TB Simatupang, MRCCC Siloam Hospitals Semanggi, dan Siloam Hospitals Agora.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah sakit Siloam di Tangerang apa saja?",
+    "answer":"Rumah Sakit Siloam di Tangerang antara lain Siloam Hospitals Lippo Village dan Siloam Hospitals Kelapa Dua.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa saja metode pembayaran telechat?",
+    "answer":"ATM\/Transfer Bank dan Gopay",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Metode Pembayaran",
+    "answer":"MCU : Pembayaran dapat dilakukan melalui QRIS, Bank Transfer & Virtual Account, Kartu Kredit dan Membayar langung di rumah sakit.\n Homecare : Pembayaran dapat dilakukan melalui QRIS, Bank Transfer & Virtual Account, Kartu Kredit dan Membayar langung di rumah sakit.\n Lab & Radiologi : Pembayaran dapat dilakukan melalui QRIS, Bank Transfer & Virtual Account dan Kartu Kredit.\n Chat Dokter 24 Jam : Pembayaran dapt dilakukan melalui ATM\/Transfer Bank dan Gopay.\n \n Saat ini, kami menerima uang tunai, debit\/ kredit, ATM\/Bank Transfer & Virtual Account, kecuali untuk Telechat pembayaran yang diterima hanya melalui ATM\/Bank Transfer dan Gopay.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Booking bisa lewat apa saja",
+    "answer":"Booking Doctor : Website, MySiloam app, Chatbot, WA bot, AI Chat\n MCU : Website, MySiloam app\n Homecare : Website, MySiloam app\n Lab & Radiologi : Website, MySiloam app \n Chat Dokter 24 Jam : MySiloam app\n Video Call Spesialis : MySiloam app",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa itu fitur Self-Check In?",
+    "answer":"Fitur untuk memudahkan pasien melakukan check-in hanya dengan menggunakan aplikasi MySiloam. FItur ini dapat digunakan jika sudah ditanggal booking yang sudah dibuat sebelumnya oleh pasien.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Apa itu fitur Self-Check Out?",
+    "answer":"Fitur untuk memudahkan pasien melakukan check-out hanya dengan menggunakan aplikasi MySiloam.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Bagaimana cara booking ambulans \/ emergency?",
+    "answer":"Dapat menghubungi 1500911.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Refund",
+    "answer":"Semua transaksi melalui Siloam Website\/Mysiloam bersifat final dan tidak dapat dikembalikan.",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Cabang Siloam dimana aja?",
+    "answer":"Siloam Hospitals Lippo Village, Rumah Sakit Umum Siloam Lippo Village, Siloam Hospitals Kelapa Dua, Siloam Hospitals Kebon Jeruk, Siloam Hospitals TB Simatupang, Siloam Jantung Diagram Cinere, MRCCC Siloam Hospitals Semanggi, Siloam Hospitals Mampang, Siloam Hospitals Asri, Siloam Hospitals Agora, Siloam Hospitals Bekasi Sepanjang Jaya, Siloam Hospitals Bekasi Timur, Siloam Hospitals Sentosa, Siloam Hospitals Bogor, Siloam Hospitals Lippo Cikarang, Siloam Hospitals Purwakarta, Siloam Hospitals Cirebon, Siloam Hospitals Palembang, Rumah Sakit Umum Syubbanul Wathon, Siloam Hospitals Semarang, Siloam Hospitals Yogyakarta, Siloam Hospitals Bangka, Siloam Hospitals Lubuklinggau, Siloam Hospitals Jambi, Siloam Hospitals Surabaya, Siloam Hospitals Jember, Siloam Hospitals Palangka Raya, Siloam Hospitals Banjarmasin, Siloam Hospitals Denpasar, BIMC Kuta, BIMC Nusa Dua, SiloamHospitals Mataram, Siloam Hospitals Balikpapan, Siloam Hospitals Medan, Siloam Hospitals Makassar, Siloam Hospitals Labuan Bajo, Siloam Hospitals Buton, Siloam Hospitals Kupang, Siloam Hospitals Manado, Siloam Hospitals Paal Dua Manado, Siloam Hospitals Ambon",
+    "source":"faq_general",
+    "hospital_name":null,
+    "hospital_slug":null,
+    "city":null,
+    "province":null,
+    "address":null
+  },
+  {
+    "question":"Rumah sakit BIMC Kuta punya nama lain apa?",
+    "answer":"Nama lain BIMC Kuta adalah Siloam Kuta",
+    "source":"faq_hospital",
+    "hospital_name":"BIMC Kuta",
+    "hospital_slug":"bimc-kuta",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Jl. Bypass Ngurah Rai No.100X, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361"
+  },
+  {
+    "question":"Apa itu BIMC Kuta?",
+    "answer":"BIMC Kuta adalah sebuah rumah sakit yang berlokasi di kawasan Kuta, Bali. Didirikan pada tahun 1998, rumah sakit ini merupakan bagian dari Siloam Hospitals Group.",
+    "source":"faq_hospital",
+    "hospital_name":"BIMC Kuta",
+    "hospital_slug":"bimc-kuta",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Jl. Bypass Ngurah Rai No.100X, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361"
+  },
+  {
+    "question":"Alamat BIMC Kuta dimana?",
+    "answer":"Lokasinya di Jl. Bypass Ngurah Rai No.100X, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361",
+    "source":"faq_hospital",
+    "hospital_name":"BIMC Kuta",
+    "hospital_slug":"bimc-kuta",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Jl. Bypass Ngurah Rai No.100X, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361"
+  },
+  {
+    "question":"Rumah sakit BIMC Nusa Dua punya nama lain apa?",
+    "answer":"Nama lain BIMC Nusa Dua adalah Siloam Kuta Selatan",
+    "source":"faq_hospital",
+    "hospital_name":"BIMC Nusa Dua",
+    "hospital_slug":"bimc-hospital-nusa-dua",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Kawasan ITDC Blok D, Jl. Nusa Dua, Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali 80363"
+  },
+  {
+    "question":"Apa nama lain Siloam Kuta Selatan?",
+    "answer":"Nama lain Siloam Kuta Selatan adalah BIMC Nusa Dua",
+    "source":"faq_hospital",
+    "hospital_name":"BIMC Nusa Dua",
+    "hospital_slug":"bimc-hospital-nusa-dua",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Kawasan ITDC Blok D, Jl. Nusa Dua, Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali 80363"
+  },
+  {
+    "question":"Apa itu BIMC Nusa Dua?",
+    "answer":"BIMC Nusa Dua, atau nama resminya BIMC Siloam Nusa Dua Hospital, adalah sebuah rumah sakit internasional yang berlokasi di kawasan pariwisata Nusa Dua, Bali.",
+    "source":"faq_hospital",
+    "hospital_name":"BIMC Nusa Dua",
+    "hospital_slug":"bimc-hospital-nusa-dua",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Kawasan ITDC Blok D, Jl. Nusa Dua, Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali 80363"
+  },
+  {
+    "question":"Alamat BIMC Nusa Dua dimana?",
+    "answer":"Lokasinya di Kawasan ITDC Blok D, Jl. Nusa Dua, Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali 80363",
+    "source":"faq_hospital",
+    "hospital_name":"BIMC Nusa Dua",
+    "hospital_slug":"bimc-hospital-nusa-dua",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Kawasan ITDC Blok D, Jl. Nusa Dua, Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali 80363"
+  },
+  {
+    "question":"Rumah sakit MRCCC Siloam Hospitals Semanggi punya nama lain apa?",
+    "answer":"Nama lain MRCCC Siloam Hospitals Semanggi adalah MRCCC atau Siloam Semanggi",
+    "source":"faq_hospital",
+    "hospital_name":"MRCCC Siloam Hospitals Semanggi",
+    "hospital_slug":"mrccc-siloam-hospitals-semanggi",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Garnisun 1 No.2-3, RT.5\/RW.4, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12930"
+  },
+  {
+    "question":"Apa nama lain Siloam Semanggi?",
+    "answer":"Nama lain Siloam Semanggi adalah MRCCC Siloam Hospitals Semanggi atau MRCCC",
+    "source":"faq_hospital",
+    "hospital_name":"MRCCC Siloam Hospitals Semanggi",
+    "hospital_slug":"mrccc-siloam-hospitals-semanggi",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Garnisun 1 No.2-3, RT.5\/RW.4, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12930"
+  },
+  {
+    "question":"Apa itu MRCCC?",
+    "answer":"MRCCC adalah singkatan dari Mochtar Riady Comprehensive Cancer Centre. Ini adalah salah satu rumah sakit yang berafiliasi dengan Siloam Hospitals Group dan berlokasi di Semanggi, Jakarta.",
+    "source":"faq_hospital",
+    "hospital_name":"MRCCC Siloam Hospitals Semanggi",
+    "hospital_slug":"mrccc-siloam-hospitals-semanggi",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Garnisun 1 No.2-3, RT.5\/RW.4, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12930"
+  },
+  {
+    "question":"Alamat MRCCC Siloam Hospitals Semanggi dimana?",
+    "answer":"Lokasinya di Jl. Garnisun 1 No.2-3, RT.5\/RW.4, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12930",
+    "source":"faq_hospital",
+    "hospital_name":"MRCCC Siloam Hospitals Semanggi",
+    "hospital_slug":"mrccc-siloam-hospitals-semanggi",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Garnisun 1 No.2-3, RT.5\/RW.4, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12930"
+  },
+  {
+    "question":"Alamat MRCCC dimana?",
+    "answer":"Lokasinya di Jl. Garnisun 1 No.2-3, RT.5\/RW.4, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12930",
+    "source":"faq_hospital",
+    "hospital_name":"MRCCC Siloam Hospitals Semanggi",
+    "hospital_slug":"mrccc-siloam-hospitals-semanggi",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Garnisun 1 No.2-3, RT.5\/RW.4, Karet Semanggi, Kecamatan Setiabudi, Kota Jakarta Selatan, Daerah Khusus Ibukota Jakarta 12930"
+  },
+  {
+    "question":"Rumah sakit RS Jantung Diagram Cinere punya nama lain apa?",
+    "answer":"Nama lain RS Jantung Diagram Cinere adalah SHCN atau Siloam Cinere",
+    "source":"faq_hospital",
+    "hospital_name":"RS Jantung Diagram Cinere",
+    "hospital_slug":"rumah-sakit-jantung-diagram",
+    "city":"Depok",
+    "province":"Jawa Barat",
+    "address":"Jl. Cinere Raya No. 19 Puri Cinere, Depok"
+  },
+  {
+    "question":"Apa nama lain Siloam Cinere?",
+    "answer":"Nama lain Siloam Cinere adalah RS Jantung Diagram Cinere atau SHCN",
+    "source":"faq_hospital",
+    "hospital_name":"RS Jantung Diagram Cinere",
+    "hospital_slug":"rumah-sakit-jantung-diagram",
+    "city":"Depok",
+    "province":"Jawa Barat",
+    "address":"Jl. Cinere Raya No. 19 Puri Cinere, Depok"
+  },
+  {
+    "question":"Apa itu SHCN?",
+    "answer":"RS Jantung Diagram Cinere adalah kepanjangan dari SHCN",
+    "source":"faq_hospital",
+    "hospital_name":"RS Jantung Diagram Cinere",
+    "hospital_slug":"rumah-sakit-jantung-diagram",
+    "city":"Depok",
+    "province":"Jawa Barat",
+    "address":"Jl. Cinere Raya No. 19 Puri Cinere, Depok"
+  },
+  {
+    "question":"Alamat RS Jantung Diagram Cinere dimana?",
+    "answer":"Lokasinya di Jl. Cinere Raya No. 19 Puri Cinere, Depok",
+    "source":"faq_hospital",
+    "hospital_name":"RS Jantung Diagram Cinere",
+    "hospital_slug":"rumah-sakit-jantung-diagram",
+    "city":"Depok",
+    "province":"Jawa Barat",
+    "address":"Jl. Cinere Raya No. 19 Puri Cinere, Depok"
+  },
+  {
+    "question":"Alamat SHCN dimana?",
+    "answer":"Lokasinya di Jl. Cinere Raya No. 19 Puri Cinere, Depok",
+    "source":"faq_hospital",
+    "hospital_name":"RS Jantung Diagram Cinere",
+    "hospital_slug":"rumah-sakit-jantung-diagram",
+    "city":"Depok",
+    "province":"Jawa Barat",
+    "address":"Jl. Cinere Raya No. 19 Puri Cinere, Depok"
+  },
+  {
+    "question":"Rumah sakit RSU Syubbanul Wathon punya nama lain apa?",
+    "answer":"Nama lain RSU Syubbanul Wathon adalah RSUSW atau Siloam Tegalrejo",
+    "source":"faq_hospital",
+    "hospital_name":"RSU Syubbanul Wathon",
+    "hospital_slug":"rumah-sakit-umum-syubbanul-wathon",
+    "city":"Magelang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Magelang - Kopeng km 08 Tegalrejo Kabupaten Magelang 56192"
+  },
+  {
+    "question":"Apa nama lain Siloam Tegalrejo?",
+    "answer":"Nama lain Siloam Tegalrejo adalah RSU Syubbanul Wathon atau RSUSW",
+    "source":"faq_hospital",
+    "hospital_name":"RSU Syubbanul Wathon",
+    "hospital_slug":"rumah-sakit-umum-syubbanul-wathon",
+    "city":"Magelang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Magelang - Kopeng km 08 Tegalrejo Kabupaten Magelang 56192"
+  },
+  {
+    "question":"Apa itu RSUSW?",
+    "answer":"RSU Syubbanul Wathon adalah kepanjangan dari RSUSW",
+    "source":"faq_hospital",
+    "hospital_name":"RSU Syubbanul Wathon",
+    "hospital_slug":"rumah-sakit-umum-syubbanul-wathon",
+    "city":"Magelang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Magelang - Kopeng km 08 Tegalrejo Kabupaten Magelang 56192"
+  },
+  {
+    "question":"Alamat RSU Syubbanul Wathon dimana?",
+    "answer":"Lokasinya di Jl. Magelang - Kopeng km 08 Tegalrejo Kabupaten Magelang 56192",
+    "source":"faq_hospital",
+    "hospital_name":"RSU Syubbanul Wathon",
+    "hospital_slug":"rumah-sakit-umum-syubbanul-wathon",
+    "city":"Magelang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Magelang - Kopeng km 08 Tegalrejo Kabupaten Magelang 56192"
+  },
+  {
+    "question":"Alamat RSUSW dimana?",
+    "answer":"Lokasinya di Jl. Magelang - Kopeng km 08 Tegalrejo Kabupaten Magelang 56192",
+    "source":"faq_hospital",
+    "hospital_name":"RSU Syubbanul Wathon",
+    "hospital_slug":"rumah-sakit-umum-syubbanul-wathon",
+    "city":"Magelang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Magelang - Kopeng km 08 Tegalrejo Kabupaten Magelang 56192"
+  },
+  {
+    "question":"Rumah sakit SILOAM CLINIC SOE punya nama lain apa?",
+    "answer":"Nama lain SILOAM CLINIC SOE adalah SCSOE atau Siloam Kota SOE",
+    "source":"faq_hospital",
+    "hospital_name":"SILOAM CLINIC SOE",
+    "hospital_slug":"",
+    "city":"Timor Tengah Selatan",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Proklamasi, RT 003 RW 02, Kelurahan Taubneno, Kecamatan Kota Soe"
+  },
+  {
+    "question":"Apa nama lain Siloam Kota SOE?",
+    "answer":"Nama lain Siloam Kota SOE adalah SILOAM CLINIC SOE atau SCSOE",
+    "source":"faq_hospital",
+    "hospital_name":"SILOAM CLINIC SOE",
+    "hospital_slug":"",
+    "city":"Timor Tengah Selatan",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Proklamasi, RT 003 RW 02, Kelurahan Taubneno, Kecamatan Kota Soe"
+  },
+  {
+    "question":"Apa itu SCSOE?",
+    "answer":"SILOAM CLINIC SOE adalah kepanjangan dari SCSOE",
+    "source":"faq_hospital",
+    "hospital_name":"SILOAM CLINIC SOE",
+    "hospital_slug":"",
+    "city":"Timor Tengah Selatan",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Proklamasi, RT 003 RW 02, Kelurahan Taubneno, Kecamatan Kota Soe"
+  },
+  {
+    "question":"Alamat SILOAM CLINIC SOE dimana?",
+    "answer":"Lokasinya di Jl. Proklamasi, RT 003 RW 02, Kelurahan Taubneno, Kecamatan Kota Soe",
+    "source":"faq_hospital",
+    "hospital_name":"SILOAM CLINIC SOE",
+    "hospital_slug":"",
+    "city":"Timor Tengah Selatan",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Proklamasi, RT 003 RW 02, Kelurahan Taubneno, Kecamatan Kota Soe"
+  },
+  {
+    "question":"Alamat SCSOE dimana?",
+    "answer":"Lokasinya di Jl. Proklamasi, RT 003 RW 02, Kelurahan Taubneno, Kecamatan Kota Soe",
+    "source":"faq_hospital",
+    "hospital_name":"SILOAM CLINIC SOE",
+    "hospital_slug":"",
+    "city":"Timor Tengah Selatan",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Proklamasi, RT 003 RW 02, Kelurahan Taubneno, Kecamatan Kota Soe"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Agora Cempaka Putih punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Agora Cempaka Putih adalah SHAG atau Siloam Cempaka Putih",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Agora Cempaka Putih",
+    "hospital_slug":"siloam-hospitals-agora",
+    "city":"Jakarta Pusat",
+    "province":"DKI Jakarta",
+    "address":"Holland Village Jakarta, Jalan Letjen. Suprapto Kav.60 No.1, RT.10\/RW.7, Cemp. Putih Tim., Kec. Cemp. Putih, Jakarta, Daerah Khusus Ibukota Jakarta 10510"
+  },
+  {
+    "question":"Apa nama lain Siloam Cempaka Putih?",
+    "answer":"Nama lain Siloam Cempaka Putih adalah Siloam Hospitals Agora Cempaka Putih atau SHAG",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Agora Cempaka Putih",
+    "hospital_slug":"siloam-hospitals-agora",
+    "city":"Jakarta Pusat",
+    "province":"DKI Jakarta",
+    "address":"Holland Village Jakarta, Jalan Letjen. Suprapto Kav.60 No.1, RT.10\/RW.7, Cemp. Putih Tim., Kec. Cemp. Putih, Jakarta, Daerah Khusus Ibukota Jakarta 10510"
+  },
+  {
+    "question":"Apa itu SHAG?",
+    "answer":"Siloam Hospitals Agora Cempaka Putih adalah kepanjangan dari SHAG",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Agora Cempaka Putih",
+    "hospital_slug":"siloam-hospitals-agora",
+    "city":"Jakarta Pusat",
+    "province":"DKI Jakarta",
+    "address":"Holland Village Jakarta, Jalan Letjen. Suprapto Kav.60 No.1, RT.10\/RW.7, Cemp. Putih Tim., Kec. Cemp. Putih, Jakarta, Daerah Khusus Ibukota Jakarta 10510"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Agora Cempaka Putih dimana?",
+    "answer":"Lokasinya di Holland Village Jakarta, Jalan Letjen. Suprapto Kav.60 No.1, RT.10\/RW.7, Cemp. Putih Tim., Kec. Cemp. Putih, Jakarta,Daerah Khusus Ibukota Jakarta 10510",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Agora Cempaka Putih",
+    "hospital_slug":"siloam-hospitals-agora",
+    "city":"Jakarta Pusat",
+    "province":"DKI Jakarta",
+    "address":"Holland Village Jakarta, Jalan Letjen. Suprapto Kav.60 No.1, RT.10\/RW.7, Cemp. Putih Tim., Kec. Cemp. Putih, Jakarta, Daerah Khusus Ibukota Jakarta 10510"
+  },
+  {
+    "question":"Alamat SHAG dimana?",
+    "answer":"Lokasinya di Holland Village Jakarta, Jalan Letjen. Suprapto Kav.60 No.1, RT.10\/RW.7, Cemp. Putih Tim., Kec. Cemp. Putih, Jakarta,Daerah Khusus Ibukota Jakarta 10510",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Agora Cempaka Putih",
+    "hospital_slug":"siloam-hospitals-agora",
+    "city":"Jakarta Pusat",
+    "province":"DKI Jakarta",
+    "address":"Holland Village Jakarta, Jalan Letjen. Suprapto Kav.60 No.1, RT.10\/RW.7, Cemp. Putih Tim., Kec. Cemp. Putih, Jakarta, Daerah Khusus Ibukota Jakarta 10510"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Ambon punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Ambon adalah SHAB atau Siloam Sirimau",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Ambon",
+    "hospital_slug":"siloam-hospitals-ambon",
+    "city":"Ambon",
+    "province":"Maluku",
+    "address":"Jl. Sultan Hasanudin No.Kel, Hative Kecil, Kec. Sirimau, Kota Ambon, Maluku, 97118, Indonesia"
+  },
+  {
+    "question":"Apa nama lain Siloam Sirimau?",
+    "answer":"Nama lain Siloam Sirimau adalah Siloam Hospitals Ambon atau SHAB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Ambon",
+    "hospital_slug":"siloam-hospitals-ambon",
+    "city":"Ambon",
+    "province":"Maluku",
+    "address":"Jl. Sultan Hasanudin No.Kel, Hative Kecil, Kec. Sirimau, Kota Ambon, Maluku, 97118, Indonesia"
+  },
+  {
+    "question":"Apa itu SHAB?",
+    "answer":"Siloam Hospitals Ambon adalah kepanjangan dari SHAB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Ambon",
+    "hospital_slug":"siloam-hospitals-ambon",
+    "city":"Ambon",
+    "province":"Maluku",
+    "address":"Jl. Sultan Hasanudin No.Kel, Hative Kecil, Kec. Sirimau, Kota Ambon, Maluku, 97118, Indonesia"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Ambon dimana?",
+    "answer":"Lokasinya di Jl. Sultan Hasanudin No.Kel, Hative Kecil, Kec. Sirimau, Kota Ambon, Maluku, 97118, Indonesia",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Ambon",
+    "hospital_slug":"siloam-hospitals-ambon",
+    "city":"Ambon",
+    "province":"Maluku",
+    "address":"Jl. Sultan Hasanudin No.Kel, Hative Kecil, Kec. Sirimau, Kota Ambon, Maluku, 97118, Indonesia"
+  },
+  {
+    "question":"Alamat SHAB dimana?",
+    "answer":"Lokasinya di Jl. Sultan Hasanudin No.Kel, Hative Kecil, Kec. Sirimau, Kota Ambon, Maluku, 97118, Indonesia",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Ambon",
+    "hospital_slug":"siloam-hospitals-ambon",
+    "city":"Ambon",
+    "province":"Maluku",
+    "address":"Jl. Sultan Hasanudin No.Kel, Hative Kecil, Kec. Sirimau, Kota Ambon, Maluku, 97118, Indonesia"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals ASRI punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals ASRI adalah SH ASRI atau Siloam Duren Tiga",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals ASRI",
+    "hospital_slug":"siloam-hospitals-asri",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Duren Tiga Raya No. 20, Duren Tiga, Jakarta Selatan"
+  },
+  {
+    "question":"Apa nama lain Siloam Duren Tiga?",
+    "answer":"Nama lain Siloam Duren Tiga adalah Siloam Hospitals ASRI atau SH ASRI",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals ASRI",
+    "hospital_slug":"siloam-hospitals-asri",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Duren Tiga Raya No. 20, Duren Tiga, Jakarta Selatan"
+  },
+  {
+    "question":"Apa itu SH ASRI?",
+    "answer":"Siloam Hospitals ASRI adalah kepanjangan dari SH ASRI",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals ASRI",
+    "hospital_slug":"siloam-hospitals-asri",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Duren Tiga Raya No. 20, Duren Tiga, Jakarta Selatan"
+  },
+  {
+    "question":"Alamat Siloam Hospitals ASRI dimana?",
+    "answer":"Lokasinya di Jl. Duren Tiga Raya No. 20, Duren Tiga, Jakarta Selatan",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals ASRI",
+    "hospital_slug":"siloam-hospitals-asri",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Duren Tiga Raya No. 20, Duren Tiga, Jakarta Selatan"
+  },
+  {
+    "question":"Alamat SH ASRI dimana?",
+    "answer":"Lokasinya di Jl. Duren Tiga Raya No. 20, Duren Tiga, Jakarta Selatan",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals ASRI",
+    "hospital_slug":"siloam-hospitals-asri",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. Duren Tiga Raya No. 20, Duren Tiga, Jakarta Selatan"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Balikpapan punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Balikpapan adalah SHBP atau Siloam Sungai Nangka",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Balikpapan",
+    "hospital_slug":"siloam-hospitals-balikpapan",
+    "city":"Balikpapan Selatan",
+    "province":"Kalimantan Timur",
+    "address":"Jl. MT Haryono No.23, Damai, Kecamatan Balikpapan Selatan, Kota Balikpapan, Kalimantan Timur 76114"
+  },
+  {
+    "question":"Apa nama lain Siloam Sungai Nangka?",
+    "answer":"Nama lain Siloam Sungai Nangka adalah Siloam Hospitals Balikpapan atau SHBP",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Balikpapan",
+    "hospital_slug":"siloam-hospitals-balikpapan",
+    "city":"Balikpapan Selatan",
+    "province":"Kalimantan Timur",
+    "address":"Jl. MT Haryono No.23, Damai, Kecamatan Balikpapan Selatan, Kota Balikpapan, Kalimantan Timur 76114"
+  },
+  {
+    "question":"Apa itu SHBP?",
+    "answer":"Siloam Hospitals Balikpapan adalah kepanjangan dari SHBP",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Balikpapan",
+    "hospital_slug":"siloam-hospitals-balikpapan",
+    "city":"Balikpapan Selatan",
+    "province":"Kalimantan Timur",
+    "address":"Jl. MT Haryono No.23, Damai, Kecamatan Balikpapan Selatan, Kota Balikpapan, Kalimantan Timur 76114"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Balikpapan dimana?",
+    "answer":"Lokasinya di Jl. MT Haryono No.23, Damai, Kecamatan Balikpapan Selatan, Kota Balikpapan, Kalimantan Timur 76114",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Balikpapan",
+    "hospital_slug":"siloam-hospitals-balikpapan",
+    "city":"Balikpapan Selatan",
+    "province":"Kalimantan Timur",
+    "address":"Jl. MT Haryono No.23, Damai, Kecamatan Balikpapan Selatan, Kota Balikpapan, Kalimantan Timur 76114"
+  },
+  {
+    "question":"Alamat SHBP dimana?",
+    "answer":"Lokasinya di Jl. MT Haryono No.23, Damai, Kecamatan Balikpapan Selatan, Kota Balikpapan, Kalimantan Timur 76114",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Balikpapan",
+    "hospital_slug":"siloam-hospitals-balikpapan",
+    "city":"Balikpapan Selatan",
+    "province":"Kalimantan Timur",
+    "address":"Jl. MT Haryono No.23, Damai, Kecamatan Balikpapan Selatan, Kota Balikpapan, Kalimantan Timur 76114"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Bangka Belitung punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Bangka Belitung adalah SHBB atau Siloam Pangkalan Baru",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bangka Belitung",
+    "hospital_slug":"siloam-hospitals-bangka",
+    "city":"Bangka Tengah",
+    "province":"Kepulauan Bangka Belitung",
+    "address":"Jl. Soekarno Hatta No.6, Dul, Kec. Pangkalan Baru, Kabupaten Bangka Tengah, Kepulauan Bangka Belitung 33684"
+  },
+  {
+    "question":"Apa nama lain Siloam Pangkalan Baru?",
+    "answer":"Nama lain Siloam Pangkalan Baru adalah Siloam Hospitals Bangka Belitung atau SHBB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bangka Belitung",
+    "hospital_slug":"siloam-hospitals-bangka",
+    "city":"Bangka Tengah",
+    "province":"Kepulauan Bangka Belitung",
+    "address":"Jl. Soekarno Hatta No.6, Dul, Kec. Pangkalan Baru, Kabupaten Bangka Tengah, Kepulauan Bangka Belitung 33684"
+  },
+  {
+    "question":"Apa itu SHBB?",
+    "answer":"Siloam Hospitals Bangka Belitung adalah kepanjangan dari SHBB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bangka Belitung",
+    "hospital_slug":"siloam-hospitals-bangka",
+    "city":"Bangka Tengah",
+    "province":"Kepulauan Bangka Belitung",
+    "address":"Jl. Soekarno Hatta No.6, Dul, Kec. Pangkalan Baru, Kabupaten Bangka Tengah, Kepulauan Bangka Belitung 33684"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Bangka Belitung dimana?",
+    "answer":"Lokasinya di Jl. Soekarno Hatta No.6, Dul, Kec. Pangkalan Baru, Kabupaten Bangka Tengah, Kepulauan Bangka Belitung 33684",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bangka Belitung",
+    "hospital_slug":"siloam-hospitals-bangka",
+    "city":"Bangka Tengah",
+    "province":"Kepulauan Bangka Belitung",
+    "address":"Jl. Soekarno Hatta No.6, Dul, Kec. Pangkalan Baru, Kabupaten Bangka Tengah, Kepulauan Bangka Belitung 33684"
+  },
+  {
+    "question":"Alamat SHBB dimana?",
+    "answer":"Lokasinya di Jl. Soekarno Hatta No.6, Dul, Kec. Pangkalan Baru, Kabupaten Bangka Tengah, Kepulauan Bangka Belitung 33684",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bangka Belitung",
+    "hospital_slug":"siloam-hospitals-bangka",
+    "city":"Bangka Tengah",
+    "province":"Kepulauan Bangka Belitung",
+    "address":"Jl. Soekarno Hatta No.6, Dul, Kec. Pangkalan Baru, Kabupaten Bangka Tengah, Kepulauan Bangka Belitung 33684"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Banjarmasin punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Banjarmasin adalah SHBJ atau Siloam Banjarmasin Tengah",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Banjarmasin",
+    "hospital_slug":"siloam-hospitals-banjarmasin",
+    "city":"Banjarmasin",
+    "province":"Kalimantan Selatan",
+    "address":"Jl. A. Yani, Sungai Baru, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70122"
+  },
+  {
+    "question":"Apa nama lain Siloam Banjarmasin Tengah?",
+    "answer":"Nama lain Siloam Banjarmasin Tengah adalah Siloam Hospitals Banjarmasin atau SHBJ",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Banjarmasin",
+    "hospital_slug":"siloam-hospitals-banjarmasin",
+    "city":"Banjarmasin",
+    "province":"Kalimantan Selatan",
+    "address":"Jl. A. Yani, Sungai Baru, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70122"
+  },
+  {
+    "question":"Apa itu SHBJ?",
+    "answer":"Siloam Hospitals Banjarmasin adalah kepanjangan dari SHBJ",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Banjarmasin",
+    "hospital_slug":"siloam-hospitals-banjarmasin",
+    "city":"Banjarmasin",
+    "province":"Kalimantan Selatan",
+    "address":"Jl. A. Yani, Sungai Baru, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70122"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Banjarmasin dimana?",
+    "answer":"Lokasinya di Jl. A. Yani, Sungai Baru, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70122",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Banjarmasin",
+    "hospital_slug":"siloam-hospitals-banjarmasin",
+    "city":"Banjarmasin",
+    "province":"Kalimantan Selatan",
+    "address":"Jl. A. Yani, Sungai Baru, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70122"
+  },
+  {
+    "question":"Alamat SHBJ dimana?",
+    "answer":"Lokasinya di Jl. A. Yani, Sungai Baru, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70122",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Banjarmasin",
+    "hospital_slug":"siloam-hospitals-banjarmasin",
+    "city":"Banjarmasin",
+    "province":"Kalimantan Selatan",
+    "address":"Jl. A. Yani, Sungai Baru, Kec. Banjarmasin Tengah, Kota Banjarmasin, Kalimantan Selatan 70122"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Bekasi Sepanjang Jaya punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Bekasi Sepanjang Jaya adalah SHBS atau Siloam Rawalumbu",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Sepanjang Jaya",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-sepanjang-jaya",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pramuka No.12, RT.004\/RW.002, Sepanjang Jaya, Kec. Rawalumbu, Kota Bks, Jawa Barat 17114"
+  },
+  {
+    "question":"Apa nama lain Siloam Rawalumbu?",
+    "answer":"Nama lain Siloam Rawalumbu adalah Siloam Hospitals Bekasi Sepanjang Jaya atau SHBS",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Sepanjang Jaya",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-sepanjang-jaya",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pramuka No.12, RT.004\/RW.002, Sepanjang Jaya, Kec. Rawalumbu, Kota Bks, Jawa Barat 17114"
+  },
+  {
+    "question":"Apa itu SHBS?",
+    "answer":"Siloam Hospitals Bekasi Sepanjang Jaya adalah kepanjangan dari SHBS",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Sepanjang Jaya",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-sepanjang-jaya",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pramuka No.12, RT.004\/RW.002, Sepanjang Jaya, Kec. Rawalumbu, Kota Bks, Jawa Barat 17114"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Bekasi Sepanjang Jaya dimana?",
+    "answer":"Lokasinya di Jl. Pramuka No.12, RT.004\/RW.002, Sepanjang Jaya, Kec. Rawalumbu, Kota Bks, Jawa Barat 17114",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Sepanjang Jaya",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-sepanjang-jaya",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pramuka No.12, RT.004\/RW.002, Sepanjang Jaya, Kec. Rawalumbu, Kota Bks, Jawa Barat 17114"
+  },
+  {
+    "question":"Alamat SHBS dimana?",
+    "answer":"Lokasinya di Jl. Pramuka No.12, RT.004\/RW.002, Sepanjang Jaya, Kec. Rawalumbu, Kota Bks, Jawa Barat 17114",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Sepanjang Jaya",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-sepanjang-jaya",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pramuka No.12, RT.004\/RW.002, Sepanjang Jaya, Kec. Rawalumbu, Kota Bks, Jawa Barat 17114"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Bekasi Timur punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Bekasi Timur adalah SHBT atau Siloam Margahayu",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Timur",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-timur",
+    "city":"Bekasi Timur",
+    "province":"Jawa Barat",
+    "address":"Jl. Chairil Anwar No.27-36, RT.004\/RW.009, Margahayu, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17113"
+  },
+  {
+    "question":"Apa nama lain Siloam Margahayu?",
+    "answer":"Nama lain Siloam Margahayu adalah Siloam Hospitals Bekasi Timur atau SHBT",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Timur",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-timur",
+    "city":"Bekasi Timur",
+    "province":"Jawa Barat",
+    "address":"Jl. Chairil Anwar No.27-36, RT.004\/RW.009, Margahayu, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17113"
+  },
+  {
+    "question":"Apa itu SHBT?",
+    "answer":"Siloam Hospitals Bekasi Timur adalah kepanjangan dari SHBT",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Timur",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-timur",
+    "city":"Bekasi Timur",
+    "province":"Jawa Barat",
+    "address":"Jl. Chairil Anwar No.27-36, RT.004\/RW.009, Margahayu, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17113"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Bekasi Timur dimana?",
+    "answer":"Lokasinya di Jl. Chairil Anwar No.27-36, RT.004\/RW.009, Margahayu, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17113",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Timur",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-timur",
+    "city":"Bekasi Timur",
+    "province":"Jawa Barat",
+    "address":"Jl. Chairil Anwar No.27-36, RT.004\/RW.009, Margahayu, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17113"
+  },
+  {
+    "question":"Alamat SHBT dimana?",
+    "answer":"Lokasinya di Jl. Chairil Anwar No.27-36, RT.004\/RW.009, Margahayu, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17113",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bekasi Timur",
+    "hospital_slug":"rumah-sakit-siloam-bekasi-timur",
+    "city":"Bekasi Timur",
+    "province":"Jawa Barat",
+    "address":"Jl. Chairil Anwar No.27-36, RT.004\/RW.009, Margahayu, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17113"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Bogor punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Bogor adalah SHBG atau Siloam Babakan",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bogor",
+    "hospital_slug":"siloam-hospitals-bogor",
+    "city":"Bogor",
+    "province":"Jawa Barat",
+    "address":"Jl. Pajajaran No.27, RT.03\/RW.08, Babakan, Kecamatan Bogor Tengah, Kota Bogor, Jawa Barat 14140"
+  },
+  {
+    "question":"Apa nama lain Siloam Babakan?",
+    "answer":"Nama lain Siloam Babakan adalah Siloam Hospitals Bogor atau SHBG",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bogor",
+    "hospital_slug":"siloam-hospitals-bogor",
+    "city":"Bogor",
+    "province":"Jawa Barat",
+    "address":"Jl. Pajajaran No.27, RT.03\/RW.08, Babakan, Kecamatan Bogor Tengah, Kota Bogor, Jawa Barat 14140"
+  },
+  {
+    "question":"Apa itu SHBG?",
+    "answer":"Siloam Hospitals Bogor adalah kepanjangan dari SHBG",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bogor",
+    "hospital_slug":"siloam-hospitals-bogor",
+    "city":"Bogor",
+    "province":"Jawa Barat",
+    "address":"Jl. Pajajaran No.27, RT.03\/RW.08, Babakan, Kecamatan Bogor Tengah, Kota Bogor, Jawa Barat 14140"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Bogor dimana?",
+    "answer":"Lokasinya di Jl. Pajajaran No.27, RT.03\/RW.08, Babakan, Kecamatan Bogor Tengah, Kota Bogor, Jawa Barat 14140",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bogor",
+    "hospital_slug":"siloam-hospitals-bogor",
+    "city":"Bogor",
+    "province":"Jawa Barat",
+    "address":"Jl. Pajajaran No.27, RT.03\/RW.08, Babakan, Kecamatan Bogor Tengah, Kota Bogor, Jawa Barat 14140"
+  },
+  {
+    "question":"Alamat SHBG dimana?",
+    "answer":"Lokasinya di Jl. Pajajaran No.27, RT.03\/RW.08, Babakan, Kecamatan Bogor Tengah, Kota Bogor, Jawa Barat 14140",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Bogor",
+    "hospital_slug":"siloam-hospitals-bogor",
+    "city":"Bogor",
+    "province":"Jawa Barat",
+    "address":"Jl. Pajajaran No.27, RT.03\/RW.08, Babakan, Kecamatan Bogor Tengah, Kota Bogor, Jawa Barat 14140"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Buton punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Buton adalah SHBN atau Siloam Wolio",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Buton",
+    "hospital_slug":"siloam-hospitals-buton",
+    "city":"Bau Bau",
+    "province":"Sulawesi Tenggara",
+    "address":"Jl. Sultan Hasanuddin No.58, Batulo, Kec. Wolio, Kota Bau-Bau, Sulawesi Tenggara 93716"
+  },
+  {
+    "question":"Apa nama lain Siloam Wolio?",
+    "answer":"Nama lain Siloam Wolio adalah Siloam Hospitals Buton atau SHBN",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Buton",
+    "hospital_slug":"siloam-hospitals-buton",
+    "city":"Bau Bau",
+    "province":"Sulawesi Tenggara",
+    "address":"Jl. Sultan Hasanuddin No.58, Batulo, Kec. Wolio, Kota Bau-Bau, Sulawesi Tenggara 93716"
+  },
+  {
+    "question":"Apa itu SHBN?",
+    "answer":"Siloam Hospitals Buton adalah kepanjangan dari SHBN",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Buton",
+    "hospital_slug":"siloam-hospitals-buton",
+    "city":"Bau Bau",
+    "province":"Sulawesi Tenggara",
+    "address":"Jl. Sultan Hasanuddin No.58, Batulo, Kec. Wolio, Kota Bau-Bau, Sulawesi Tenggara 93716"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Buton dimana?",
+    "answer":"Lokasinya di Jl. Sultan Hasanuddin No.58, Batulo, Kec. Wolio, Kota Bau-Bau, Sulawesi Tenggara 93716",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Buton",
+    "hospital_slug":"siloam-hospitals-buton",
+    "city":"Bau Bau",
+    "province":"Sulawesi Tenggara",
+    "address":"Jl. Sultan Hasanuddin No.58, Batulo, Kec. Wolio, Kota Bau-Bau, Sulawesi Tenggara 93716"
+  },
+  {
+    "question":"Alamat SHBN dimana?",
+    "answer":"Lokasinya di Jl. Sultan Hasanuddin No.58, Batulo, Kec. Wolio, Kota Bau-Bau, Sulawesi Tenggara 93716",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Buton",
+    "hospital_slug":"siloam-hospitals-buton",
+    "city":"Bau Bau",
+    "province":"Sulawesi Tenggara",
+    "address":"Jl. Sultan Hasanuddin No.58, Batulo, Kec. Wolio, Kota Bau-Bau, Sulawesi Tenggara 93716"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Denpasar punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Denpasar adalah SHDP atau Siloam Kuta",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Denpasar",
+    "hospital_slug":"siloam-hospitals-denpasar",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Jl. Sunset Road No.818, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361"
+  },
+  {
+    "question":"Apa nama lain Siloam Kuta?",
+    "answer":"Nama lain Siloam Kuta adalah Siloam Hospitals Denpasar atau SHDP",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Denpasar",
+    "hospital_slug":"siloam-hospitals-denpasar",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Jl. Sunset Road No.818, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361"
+  },
+  {
+    "question":"Apa itu SHDP?",
+    "answer":"Siloam Hospitals Denpasar adalah kepanjangan dari SHDP",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Denpasar",
+    "hospital_slug":"siloam-hospitals-denpasar",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Jl. Sunset Road No.818, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Denpasar dimana?",
+    "answer":"Lokasinya di Jl. Sunset Road No.818, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Denpasar",
+    "hospital_slug":"siloam-hospitals-denpasar",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Jl. Sunset Road No.818, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361"
+  },
+  {
+    "question":"Alamat SHDP dimana?",
+    "answer":"Lokasinya di Jl. Sunset Road No.818, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Denpasar",
+    "hospital_slug":"siloam-hospitals-denpasar",
+    "city":"Badung",
+    "province":"Bali",
+    "address":"Jl. Sunset Road No.818, Kuta, Kec. Kuta, Kabupaten Badung, Bali 80361"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Jambi punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Jambi adalah SHJB atau Siloam Jambi Selatan",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jambi",
+    "hospital_slug":"siloam-hospitals-jambi",
+    "city":"Jambi",
+    "province":"Jambi",
+    "address":"Jl. Soekarno-Hatta, Paal Merah, Kec. Jambi Sel., Kota Jambi, Jambi 36139"
+  },
+  {
+    "question":"Apa nama lain Siloam Jambi Selatan?",
+    "answer":"Nama lain Siloam Jambi Selatan adalah Siloam Hospitals Jambi atau SHJB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jambi",
+    "hospital_slug":"siloam-hospitals-jambi",
+    "city":"Jambi",
+    "province":"Jambi",
+    "address":"Jl. Soekarno-Hatta, Paal Merah, Kec. Jambi Sel., Kota Jambi, Jambi 36139"
+  },
+  {
+    "question":"Apa itu SHJB?",
+    "answer":"Siloam Hospitals Jambi adalah kepanjangan dari SHJB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jambi",
+    "hospital_slug":"siloam-hospitals-jambi",
+    "city":"Jambi",
+    "province":"Jambi",
+    "address":"Jl. Soekarno-Hatta, Paal Merah, Kec. Jambi Sel., Kota Jambi, Jambi 36139"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Jambi dimana?",
+    "answer":"Lokasinya di Jl. Soekarno-Hatta, Paal Merah, Kec. Jambi Sel., Kota Jambi, Jambi 36139",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jambi",
+    "hospital_slug":"siloam-hospitals-jambi",
+    "city":"Jambi",
+    "province":"Jambi",
+    "address":"Jl. Soekarno-Hatta, Paal Merah, Kec. Jambi Sel., Kota Jambi, Jambi 36139"
+  },
+  {
+    "question":"Alamat SHJB dimana?",
+    "answer":"Lokasinya di Jl. Soekarno-Hatta, Paal Merah, Kec. Jambi Sel., Kota Jambi, Jambi 36139",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jambi",
+    "hospital_slug":"siloam-hospitals-jambi",
+    "city":"Jambi",
+    "province":"Jambi",
+    "address":"Jl. Soekarno-Hatta, Paal Merah, Kec. Jambi Sel., Kota Jambi, Jambi 36139"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Jember punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Jember adalah SHJR atau Siloam Kaliwates",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jember",
+    "hospital_slug":"siloam-hospitals-jember",
+    "city":"Jember",
+    "province":"Jawa Timur",
+    "address":"Jl. Gajah Mada No.104, Kb. Kidul, Jember Kidul, Kec. Kaliwates, Kabupaten Jember, Jawa Timur 68131"
+  },
+  {
+    "question":"Apa nama lain Siloam Kaliwates?",
+    "answer":"Nama lain Siloam Kaliwates adalah Siloam Hospitals Jember atau SHJR",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jember",
+    "hospital_slug":"siloam-hospitals-jember",
+    "city":"Jember",
+    "province":"Jawa Timur",
+    "address":"Jl. Gajah Mada No.104, Kb. Kidul, Jember Kidul, Kec. Kaliwates, Kabupaten Jember, Jawa Timur 68131"
+  },
+  {
+    "question":"Apa itu SHJR?",
+    "answer":"Siloam Hospitals Jember adalah kepanjangan dari SHJR",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jember",
+    "hospital_slug":"siloam-hospitals-jember",
+    "city":"Jember",
+    "province":"Jawa Timur",
+    "address":"Jl. Gajah Mada No.104, Kb. Kidul, Jember Kidul, Kec. Kaliwates, Kabupaten Jember, Jawa Timur 68131"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Jember dimana?",
+    "answer":"Lokasinya di Jl. Gajah Mada No.104, Kb. Kidul, Jember Kidul, Kec. Kaliwates, Kabupaten Jember, Jawa Timur 68131",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jember",
+    "hospital_slug":"siloam-hospitals-jember",
+    "city":"Jember",
+    "province":"Jawa Timur",
+    "address":"Jl. Gajah Mada No.104, Kb. Kidul, Jember Kidul, Kec. Kaliwates, Kabupaten Jember, Jawa Timur 68131"
+  },
+  {
+    "question":"Alamat SHJR dimana?",
+    "answer":"Lokasinya di Jl. Gajah Mada No.104, Kb. Kidul, Jember Kidul, Kec. Kaliwates, Kabupaten Jember, Jawa Timur 68131",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Jember",
+    "hospital_slug":"siloam-hospitals-jember",
+    "city":"Jember",
+    "province":"Jawa Timur",
+    "address":"Jl. Gajah Mada No.104, Kb. Kidul, Jember Kidul, Kec. Kaliwates, Kabupaten Jember, Jawa Timur 68131"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Kebon Jeruk punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Kebon Jeruk adalah SHKJ atau Siloam Kebon Jeruk",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kebon Jeruk",
+    "hospital_slug":"siloam-hospitals-kebon-jeruk",
+    "city":"Jakarta Barat",
+    "province":"DKI Jakarta",
+    "address":"Jl. Perjuangan No.8, RT.14\/RW.10, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530"
+  },
+  {
+    "question":"Apa nama lain Siloam Kebon Jeruk?",
+    "answer":"Nama lain Siloam Kebon Jeruk adalah Siloam Hospitals Kebon Jeruk atau SHKJ",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kebon Jeruk",
+    "hospital_slug":"siloam-hospitals-kebon-jeruk",
+    "city":"Jakarta Barat",
+    "province":"DKI Jakarta",
+    "address":"Jl. Perjuangan No.8, RT.14\/RW.10, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530"
+  },
+  {
+    "question":"Apa itu SHKJ?",
+    "answer":"Siloam Hospitals Kebon Jeruk adalah kepanjangan dari SHKJ",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kebon Jeruk",
+    "hospital_slug":"siloam-hospitals-kebon-jeruk",
+    "city":"Jakarta Barat",
+    "province":"DKI Jakarta",
+    "address":"Jl. Perjuangan No.8, RT.14\/RW.10, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Kebon Jeruk dimana?",
+    "answer":"Lokasinya di Jl. Perjuangan No.8, RT.14\/RW.10, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kebon Jeruk",
+    "hospital_slug":"siloam-hospitals-kebon-jeruk",
+    "city":"Jakarta Barat",
+    "province":"DKI Jakarta",
+    "address":"Jl. Perjuangan No.8, RT.14\/RW.10, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530"
+  },
+  {
+    "question":"Alamat SHKJ dimana?",
+    "answer":"Lokasinya di Jl. Perjuangan No.8, RT.14\/RW.10, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kebon Jeruk",
+    "hospital_slug":"siloam-hospitals-kebon-jeruk",
+    "city":"Jakarta Barat",
+    "province":"DKI Jakarta",
+    "address":"Jl. Perjuangan No.8, RT.14\/RW.10, Kb. Jeruk, Kec. Kb. Jeruk, Kota Jakarta Barat, Daerah Khusus Ibukota Jakarta 11530"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Kelapa Dua punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Kelapa Dua adalah SHKD atau Siloam Kelapa Dua",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kelapa Dua",
+    "hospital_slug":"siloam-hospitals-kelapa-dua",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Kelapa Dua Raya No.1001, Klp. Dua, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Apa nama lain Siloam Kelapa Dua?",
+    "answer":"Nama lain Siloam Kelapa Dua adalah Siloam Hospitals Kelapa Dua atau SHKD",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kelapa Dua",
+    "hospital_slug":"siloam-hospitals-kelapa-dua",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Kelapa Dua Raya No.1001, Klp. Dua, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Apa itu SHKD?",
+    "answer":"Siloam Hospitals Kelapa Dua adalah kepanjangan dari SHKD",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kelapa Dua",
+    "hospital_slug":"siloam-hospitals-kelapa-dua",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Kelapa Dua Raya No.1001, Klp. Dua, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Kelapa Dua dimana?",
+    "answer":"Lokasinya di Jl. Kelapa Dua Raya No.1001, Klp. Dua, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kelapa Dua",
+    "hospital_slug":"siloam-hospitals-kelapa-dua",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Kelapa Dua Raya No.1001, Klp. Dua, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Alamat SHKD dimana?",
+    "answer":"Lokasinya di Jl. Kelapa Dua Raya No.1001, Klp. Dua, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kelapa Dua",
+    "hospital_slug":"siloam-hospitals-kelapa-dua",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Kelapa Dua Raya No.1001, Klp. Dua, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Kupang punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Kupang adalah SHKP atau Siloam Fatululi",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kupang",
+    "hospital_slug":"siloam-hospitals-kupang",
+    "city":"Oebobo",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. R. W. Monginsidi, Fatululi, Kec. Oebobo, Kota Kupang, Nusa Tenggara Tim."
+  },
+  {
+    "question":"Apa nama lain Siloam Fatululi?",
+    "answer":"Nama lain Siloam Fatululi adalah Siloam Hospitals Kupang atau SHKP",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kupang",
+    "hospital_slug":"siloam-hospitals-kupang",
+    "city":"Oebobo",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. R. W. Monginsidi, Fatululi, Kec. Oebobo, Kota Kupang, Nusa Tenggara Tim."
+  },
+  {
+    "question":"Apa itu SHKP?",
+    "answer":"Siloam Hospitals Kupang adalah kepanjangan dari SHKP",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kupang",
+    "hospital_slug":"siloam-hospitals-kupang",
+    "city":"Oebobo",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. R. W. Monginsidi, Fatululi, Kec. Oebobo, Kota Kupang, Nusa Tenggara Tim."
+  },
+  {
+    "question":"Alamat Siloam Hospitals Kupang dimana?",
+    "answer":"Lokasinya di Jl. R. W. Monginsidi, Fatululi, Kec. Oebobo, Kota Kupang, Nusa Tenggara Tim.",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kupang",
+    "hospital_slug":"siloam-hospitals-kupang",
+    "city":"Oebobo",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. R. W. Monginsidi, Fatululi, Kec. Oebobo, Kota Kupang, Nusa Tenggara Tim."
+  },
+  {
+    "question":"Alamat SHKP dimana?",
+    "answer":"Lokasinya di Jl. R. W. Monginsidi, Fatululi, Kec. Oebobo, Kota Kupang, Nusa Tenggara Tim.",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Kupang",
+    "hospital_slug":"siloam-hospitals-kupang",
+    "city":"Oebobo",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. R. W. Monginsidi, Fatululi, Kec. Oebobo, Kota Kupang, Nusa Tenggara Tim."
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Labuan Bajo punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Labuan Bajo adalah SHLB atau Siloam Komodo",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Labuan Bajo",
+    "hospital_slug":"siloam-hospitals-labuan-bajo",
+    "city":"Manggarai Barat",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Gabriel Gampur Desa Gorontalo, Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara 86754"
+  },
+  {
+    "question":"Apa nama lain Siloam Komodo?",
+    "answer":"Nama lain Siloam Komodo adalah Siloam Hospitals Labuan Bajo atau SHLB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Labuan Bajo",
+    "hospital_slug":"siloam-hospitals-labuan-bajo",
+    "city":"Manggarai Barat",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Gabriel Gampur Desa Gorontalo, Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara 86754"
+  },
+  {
+    "question":"Apa itu SHLB?",
+    "answer":"Siloam Hospitals Labuan Bajo adalah kepanjangan dari SHLB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Labuan Bajo",
+    "hospital_slug":"siloam-hospitals-labuan-bajo",
+    "city":"Manggarai Barat",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Gabriel Gampur Desa Gorontalo, Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara 86754"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Labuan Bajo dimana?",
+    "answer":"Lokasinya di Jl. Gabriel Gampur Desa Gorontalo, Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara 86754",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Labuan Bajo",
+    "hospital_slug":"siloam-hospitals-labuan-bajo",
+    "city":"Manggarai Barat",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Gabriel Gampur Desa Gorontalo, Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara 86754"
+  },
+  {
+    "question":"Alamat SHLB dimana?",
+    "answer":"Lokasinya di Jl. Gabriel Gampur Desa Gorontalo, Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara 86754",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Labuan Bajo",
+    "hospital_slug":"siloam-hospitals-labuan-bajo",
+    "city":"Manggarai Barat",
+    "province":"Nusa Tenggara Timur",
+    "address":"Jl. Gabriel Gampur Desa Gorontalo, Labuan Bajo, Komodo, West Manggarai Regency, East Nusa Tenggara 86754"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Lippo Cikarang punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Lippo Cikarang adalah SHLC atau Siloam Cikarang",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Cikarang",
+    "hospital_slug":"siloam-hospitals-lippo-cikarang",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. MH. Thamrin No.Kav. 105, Cibatu, Cikarang Sel., Kabupaten Bekasi, Jawa Barat 17530"
+  },
+  {
+    "question":"Apa nama lain Siloam Cikarang?",
+    "answer":"Nama lain Siloam Cikarang adalah Siloam Hospitals Lippo Cikarang atau SHLC",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Cikarang",
+    "hospital_slug":"siloam-hospitals-lippo-cikarang",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. MH. Thamrin No.Kav. 105, Cibatu, Cikarang Sel., Kabupaten Bekasi, Jawa Barat 17530"
+  },
+  {
+    "question":"Apa itu SHLC?",
+    "answer":"Siloam Hospitals Lippo Cikarang adalah kepanjangan dari SHLC",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Cikarang",
+    "hospital_slug":"siloam-hospitals-lippo-cikarang",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. MH. Thamrin No.Kav. 105, Cibatu, Cikarang Sel., Kabupaten Bekasi, Jawa Barat 17530"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Lippo Cikarang dimana?",
+    "answer":"Lokasinya di Jl. MH. Thamrin No.Kav. 105, Cibatu, Cikarang Sel., Kabupaten Bekasi, Jawa Barat 17530",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Cikarang",
+    "hospital_slug":"siloam-hospitals-lippo-cikarang",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. MH. Thamrin No.Kav. 105, Cibatu, Cikarang Sel., Kabupaten Bekasi, Jawa Barat 17530"
+  },
+  {
+    "question":"Alamat SHLC dimana?",
+    "answer":"Lokasinya di Jl. MH. Thamrin No.Kav. 105, Cibatu, Cikarang Sel., Kabupaten Bekasi, Jawa Barat 17530",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Cikarang",
+    "hospital_slug":"siloam-hospitals-lippo-cikarang",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. MH. Thamrin No.Kav. 105, Cibatu, Cikarang Sel., Kabupaten Bekasi, Jawa Barat 17530"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Lippo Village punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Lippo Village adalah SHLV atau Siloam Karawaci",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Village",
+    "hospital_slug":"siloam-hospitals-lippo-village",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Siloam Lippo Karawaci No.6, Bencongan, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Apa nama lain Siloam Karawaci?",
+    "answer":"Nama lain Siloam Karawaci adalah Siloam Hospitals Lippo Village atau SHLV",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Village",
+    "hospital_slug":"siloam-hospitals-lippo-village",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Siloam Lippo Karawaci No.6, Bencongan, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Apa itu SHLV?",
+    "answer":"Siloam Hospitals Lippo Village adalah kepanjangan dari SHLV",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Village",
+    "hospital_slug":"siloam-hospitals-lippo-village",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Siloam Lippo Karawaci No.6, Bencongan, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Lippo Village dimana?",
+    "answer":"Lokasinya di Jl. Siloam Lippo Karawaci No.6, Bencongan, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Village",
+    "hospital_slug":"siloam-hospitals-lippo-village",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Siloam Lippo Karawaci No.6, Bencongan, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Alamat SHLV dimana?",
+    "answer":"Lokasinya di Jl. Siloam Lippo Karawaci No.6, Bencongan, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lippo Village",
+    "hospital_slug":"siloam-hospitals-lippo-village",
+    "city":"Tangerang",
+    "province":"Banten",
+    "address":"Jl. Siloam Lippo Karawaci No.6, Bencongan, Kec. Klp. Dua, Kabupaten Tangerang, Banten 15810"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Lubuk Linggau punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Lubuk Linggau adalah SHLL atau Siloam Taba Jemekeh",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lubuk Linggau",
+    "hospital_slug":"rumah-sakit-siloam-silampari",
+    "city":"Lubuk Linggau",
+    "province":"Sumatera Selatan",
+    "address":"Jl. Yos Sudarso No.RT.11, Taba Jemekeh, Kec. Lubuk Linggau Tim. I, Kota Lubuklinggau, Sumatera Selatan 31613"
+  },
+  {
+    "question":"Apa nama lain Siloam Taba Jemekeh?",
+    "answer":"Nama lain Siloam Taba Jemekeh adalah Siloam Hospitals Lubuk Linggau atau SHLL",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lubuk Linggau",
+    "hospital_slug":"rumah-sakit-siloam-silampari",
+    "city":"Lubuk Linggau",
+    "province":"Sumatera Selatan",
+    "address":"Jl. Yos Sudarso No.RT.11, Taba Jemekeh, Kec. Lubuk Linggau Tim. I, Kota Lubuklinggau, Sumatera Selatan 31613"
+  },
+  {
+    "question":"Apa itu SHLL?",
+    "answer":"Siloam Hospitals Lubuk Linggau adalah kepanjangan dari SHLL",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lubuk Linggau",
+    "hospital_slug":"rumah-sakit-siloam-silampari",
+    "city":"Lubuk Linggau",
+    "province":"Sumatera Selatan",
+    "address":"Jl. Yos Sudarso No.RT.11, Taba Jemekeh, Kec. Lubuk Linggau Tim. I, Kota Lubuklinggau, Sumatera Selatan 31613"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Lubuk Linggau dimana?",
+    "answer":"Lokasinya di Jl. Yos Sudarso No.RT.11, Taba Jemekeh, Kec. Lubuk Linggau Tim. I, Kota Lubuklinggau, Sumatera Selatan 31613",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lubuk Linggau",
+    "hospital_slug":"rumah-sakit-siloam-silampari",
+    "city":"Lubuk Linggau",
+    "province":"Sumatera Selatan",
+    "address":"Jl. Yos Sudarso No.RT.11, Taba Jemekeh, Kec. Lubuk Linggau Tim. I, Kota Lubuklinggau, Sumatera Selatan 31613"
+  },
+  {
+    "question":"Alamat SHLL dimana?",
+    "answer":"Lokasinya di Jl. Yos Sudarso No.RT.11, Taba Jemekeh, Kec. Lubuk Linggau Tim. I, Kota Lubuklinggau, Sumatera Selatan 31613",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Lubuk Linggau",
+    "hospital_slug":"rumah-sakit-siloam-silampari",
+    "city":"Lubuk Linggau",
+    "province":"Sumatera Selatan",
+    "address":"Jl. Yos Sudarso No.RT.11, Taba Jemekeh, Kec. Lubuk Linggau Tim. I, Kota Lubuklinggau, Sumatera Selatan 31613"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Makassar punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Makassar adalah SHMK atau Siloam Tanjung Merdeka",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Makassar",
+    "hospital_slug":"siloam-hospitals-makassar",
+    "city":"Makassar",
+    "province":"Sulawesi Selatan",
+    "address":"JALAN METRO TANJUNG BUNGA KAV. 9 TANJUNG MERDEKA - TAMALATE MAKASSAR"
+  },
+  {
+    "question":"Apa nama lain Siloam Tanjung Merdeka?",
+    "answer":"Nama lain Siloam Tanjung Merdeka adalah Siloam Hospitals Makassar atau SHMK",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Makassar",
+    "hospital_slug":"siloam-hospitals-makassar",
+    "city":"Makassar",
+    "province":"Sulawesi Selatan",
+    "address":"JALAN METRO TANJUNG BUNGA KAV. 9 TANJUNG MERDEKA - TAMALATE MAKASSAR"
+  },
+  {
+    "question":"Apa itu SHMK?",
+    "answer":"Siloam Hospitals Makassar adalah kepanjangan dari SHMK",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Makassar",
+    "hospital_slug":"siloam-hospitals-makassar",
+    "city":"Makassar",
+    "province":"Sulawesi Selatan",
+    "address":"JALAN METRO TANJUNG BUNGA KAV. 9 TANJUNG MERDEKA - TAMALATE MAKASSAR"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Makassar dimana?",
+    "answer":"Lokasinya di JALAN METRO TANJUNG BUNGA KAV. 9 TANJUNG MERDEKA - TAMALATE MAKASSAR",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Makassar",
+    "hospital_slug":"siloam-hospitals-makassar",
+    "city":"Makassar",
+    "province":"Sulawesi Selatan",
+    "address":"JALAN METRO TANJUNG BUNGA KAV. 9 TANJUNG MERDEKA - TAMALATE MAKASSAR"
+  },
+  {
+    "question":"Alamat SHMK dimana?",
+    "answer":"Lokasinya di JALAN METRO TANJUNG BUNGA KAV. 9 TANJUNG MERDEKA - TAMALATE MAKASSAR",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Makassar",
+    "hospital_slug":"siloam-hospitals-makassar",
+    "city":"Makassar",
+    "province":"Sulawesi Selatan",
+    "address":"JALAN METRO TANJUNG BUNGA KAV. 9 TANJUNG MERDEKA - TAMALATE MAKASSAR"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Mampang punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Mampang adalah SHMA atau Siloam Pancoran",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mampang",
+    "hospital_slug":"siloam-hospitals-mampang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"JL. Mampang Prapatan XVI, Kel. Duren Tiga, Kec. Pancoran, Kota Adm. Jakarta Selatan, Prov. DKI Jakarta"
+  },
+  {
+    "question":"Apa nama lain Siloam Pancoran?",
+    "answer":"Nama lain Siloam Pancoran adalah Siloam Hospitals Mampang atau SHMA",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mampang",
+    "hospital_slug":"siloam-hospitals-mampang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"JL. Mampang Prapatan XVI, Kel. Duren Tiga, Kec. Pancoran, Kota Adm. Jakarta Selatan, Prov. DKI Jakarta"
+  },
+  {
+    "question":"Apa itu SHMA?",
+    "answer":"Siloam Hospitals Mampang adalah kepanjangan dari SHMA",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mampang",
+    "hospital_slug":"siloam-hospitals-mampang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"JL. Mampang Prapatan XVI, Kel. Duren Tiga, Kec. Pancoran, Kota Adm. Jakarta Selatan, Prov. DKI Jakarta"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Mampang dimana?",
+    "answer":"Lokasinya di JL. Mampang Prapatan XVI, Kel. Duren Tiga, Kec. Pancoran, Kota Adm. Jakarta Selatan, Prov. DKI Jakarta",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mampang",
+    "hospital_slug":"siloam-hospitals-mampang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"JL. Mampang Prapatan XVI, Kel. Duren Tiga, Kec. Pancoran, Kota Adm. Jakarta Selatan, Prov. DKI Jakarta"
+  },
+  {
+    "question":"Alamat SHMA dimana?",
+    "answer":"Lokasinya di JL. Mampang Prapatan XVI, Kel. Duren Tiga, Kec. Pancoran, Kota Adm. Jakarta Selatan, Prov. DKI Jakarta",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mampang",
+    "hospital_slug":"siloam-hospitals-mampang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"JL. Mampang Prapatan XVI, Kel. Duren Tiga, Kec. Pancoran, Kota Adm. Jakarta Selatan, Prov. DKI Jakarta"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Manado punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Manado adalah SHMN atau Siloam Wenang",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Manado",
+    "hospital_slug":"siloam-hospitals-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Sam Ratulangi No.22, Wenang Utara, Kec. Wenang, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Apa nama lain Siloam Wenang?",
+    "answer":"Nama lain Siloam Wenang adalah Siloam Hospitals Manado atau SHMN",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Manado",
+    "hospital_slug":"siloam-hospitals-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Sam Ratulangi No.22, Wenang Utara, Kec. Wenang, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Apa itu SHMN?",
+    "answer":"Siloam Hospitals Manado adalah kepanjangan dari SHMN",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Manado",
+    "hospital_slug":"siloam-hospitals-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Sam Ratulangi No.22, Wenang Utara, Kec. Wenang, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Manado dimana?",
+    "answer":"Lokasinya di Jl. Sam Ratulangi No.22, Wenang Utara, Kec. Wenang, Kota Manado, Sulawesi Utara",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Manado",
+    "hospital_slug":"siloam-hospitals-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Sam Ratulangi No.22, Wenang Utara, Kec. Wenang, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Alamat SHMN dimana?",
+    "answer":"Lokasinya di Jl. Sam Ratulangi No.22, Wenang Utara, Kec. Wenang, Kota Manado, Sulawesi Utara",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Manado",
+    "hospital_slug":"siloam-hospitals-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Sam Ratulangi No.22, Wenang Utara, Kec. Wenang, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Mataram punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Mataram adalah SHMT atau Siloam Pagesangan",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mataram",
+    "hospital_slug":"siloam-hospitals-mataram",
+    "city":"Mataram",
+    "province":"Nusa Tenggara Barat",
+    "address":"Jl. Majapahit No.10, Pagesangan, Kec. Mataram, Kota Mataram, Nusa Tenggara Bar. 83115"
+  },
+  {
+    "question":"Apa nama lain Siloam Pagesangan?",
+    "answer":"Nama lain Siloam Pagesangan adalah Siloam Hospitals Mataram atau SHMT",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mataram",
+    "hospital_slug":"siloam-hospitals-mataram",
+    "city":"Mataram",
+    "province":"Nusa Tenggara Barat",
+    "address":"Jl. Majapahit No.10, Pagesangan, Kec. Mataram, Kota Mataram, Nusa Tenggara Bar. 83115"
+  },
+  {
+    "question":"Apa itu SHMT?",
+    "answer":"Siloam Hospitals Mataram adalah kepanjangan dari SHMT",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mataram",
+    "hospital_slug":"siloam-hospitals-mataram",
+    "city":"Mataram",
+    "province":"Nusa Tenggara Barat",
+    "address":"Jl. Majapahit No.10, Pagesangan, Kec. Mataram, Kota Mataram, Nusa Tenggara Bar. 83115"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Mataram dimana?",
+    "answer":"Lokasinya di Jl. Majapahit No.10, Pagesangan, Kec. Mataram, Kota Mataram, Nusa Tenggara Bar. 83115",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mataram",
+    "hospital_slug":"siloam-hospitals-mataram",
+    "city":"Mataram",
+    "province":"Nusa Tenggara Barat",
+    "address":"Jl. Majapahit No.10, Pagesangan, Kec. Mataram, Kota Mataram, Nusa Tenggara Bar. 83115"
+  },
+  {
+    "question":"Alamat SHMT dimana?",
+    "answer":"Lokasinya di Jl. Majapahit No.10, Pagesangan, Kec. Mataram, Kota Mataram, Nusa Tenggara Bar. 83115",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Mataram",
+    "hospital_slug":"siloam-hospitals-mataram",
+    "city":"Mataram",
+    "province":"Nusa Tenggara Barat",
+    "address":"Jl. Majapahit No.10, Pagesangan, Kec. Mataram, Kota Mataram, Nusa Tenggara Bar. 83115"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Medan punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Medan adalah SHMD atau Siloam Medan Petisah",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Medan",
+    "hospital_slug":"rumah-sakit-siloam-dhirga-surya",
+    "city":"Medan",
+    "province":"Sumatera Utara",
+    "address":"Jl. Imam Bonjol No.6, Petisah Tengah, Kec. Medan Petisah, Kota Medan, Sumatera Utara 20212"
+  },
+  {
+    "question":"Apa nama lain Siloam Medan Petisah?",
+    "answer":"Nama lain Siloam Medan Petisah adalah Siloam Hospitals Medan atau SHMD",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Medan",
+    "hospital_slug":"rumah-sakit-siloam-dhirga-surya",
+    "city":"Medan",
+    "province":"Sumatera Utara",
+    "address":"Jl. Imam Bonjol No.6, Petisah Tengah, Kec. Medan Petisah, Kota Medan, Sumatera Utara 20212"
+  },
+  {
+    "question":"Apa itu SHMD?",
+    "answer":"Siloam Hospitals Medan adalah kepanjangan dari SHMD",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Medan",
+    "hospital_slug":"rumah-sakit-siloam-dhirga-surya",
+    "city":"Medan",
+    "province":"Sumatera Utara",
+    "address":"Jl. Imam Bonjol No.6, Petisah Tengah, Kec. Medan Petisah, Kota Medan, Sumatera Utara 20212"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Medan dimana?",
+    "answer":"Lokasinya di Jl. Imam Bonjol No.6, Petisah Tengah, Kec. Medan Petisah, Kota Medan, Sumatera Utara 20212",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Medan",
+    "hospital_slug":"rumah-sakit-siloam-dhirga-surya",
+    "city":"Medan",
+    "province":"Sumatera Utara",
+    "address":"Jl. Imam Bonjol No.6, Petisah Tengah, Kec. Medan Petisah, Kota Medan, Sumatera Utara 20212"
+  },
+  {
+    "question":"Alamat SHMD dimana?",
+    "answer":"Lokasinya di Jl. Imam Bonjol No.6, Petisah Tengah, Kec. Medan Petisah, Kota Medan, Sumatera Utara 20212",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Medan",
+    "hospital_slug":"rumah-sakit-siloam-dhirga-surya",
+    "city":"Medan",
+    "province":"Sumatera Utara",
+    "address":"Jl. Imam Bonjol No.6, Petisah Tengah, Kec. Medan Petisah, Kota Medan, Sumatera Utara 20212"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Paal Dua punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Paal Dua adalah SHPD atau Siloam Paal Dua",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Paal Dua",
+    "hospital_slug":"siloam-hospitals-paal-dua-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Yos Sudarso No.38-40, Paal Dua, Kec. Paal Dua, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Apa nama lain Siloam Paal Dua?",
+    "answer":"Nama lain Siloam Paal Dua adalah Siloam Hospitals Paal Dua atau SHPD",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Paal Dua",
+    "hospital_slug":"siloam-hospitals-paal-dua-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Yos Sudarso No.38-40, Paal Dua, Kec. Paal Dua, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Apa itu SHPD?",
+    "answer":"Siloam Hospitals Paal Dua adalah kepanjangan dari SHPD",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Paal Dua",
+    "hospital_slug":"siloam-hospitals-paal-dua-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Yos Sudarso No.38-40, Paal Dua, Kec. Paal Dua, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Paal Dua dimana?",
+    "answer":"Lokasinya di Jl. Yos Sudarso No.38-40, Paal Dua, Kec. Paal Dua, Kota Manado, Sulawesi Utara",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Paal Dua",
+    "hospital_slug":"siloam-hospitals-paal-dua-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Yos Sudarso No.38-40, Paal Dua, Kec. Paal Dua, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Alamat SHPD dimana?",
+    "answer":"Lokasinya di Jl. Yos Sudarso No.38-40, Paal Dua, Kec. Paal Dua, Kota Manado, Sulawesi Utara",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Paal Dua",
+    "hospital_slug":"siloam-hospitals-paal-dua-manado",
+    "city":"Manado",
+    "province":"Sulawesi Utara",
+    "address":"Jl. Yos Sudarso No.38-40, Paal Dua, Kec. Paal Dua, Kota Manado, Sulawesi Utara"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Palangkaraya punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Palangkaraya adalah SHPR atau Siloam Pahandut",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Palangkaraya",
+    "hospital_slug":"siloam-hospitals-palangka-raya",
+    "city":"Palangka Raya",
+    "province":"Kalimantan Tengah",
+    "address":"KM 4, Jl. RTA Milono No.425, Langkai, Kec. Pahandut, Kota Palangka Raya, Kalimantan Tengah 73111"
+  },
+  {
+    "question":"Apa nama lain Siloam Pahandut?",
+    "answer":"Nama lain Siloam Pahandut adalah Siloam Hospitals Palangkaraya atau SHPR",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Palangkaraya",
+    "hospital_slug":"siloam-hospitals-palangka-raya",
+    "city":"Palangka Raya",
+    "province":"Kalimantan Tengah",
+    "address":"KM 4, Jl. RTA Milono No.425, Langkai, Kec. Pahandut, Kota Palangka Raya, Kalimantan Tengah 73111"
+  },
+  {
+    "question":"Apa itu SHPR?",
+    "answer":"Siloam Hospitals Palangkaraya adalah kepanjangan dari SHPR",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Palangkaraya",
+    "hospital_slug":"siloam-hospitals-palangka-raya",
+    "city":"Palangka Raya",
+    "province":"Kalimantan Tengah",
+    "address":"KM 4, Jl. RTA Milono No.425, Langkai, Kec. Pahandut, Kota Palangka Raya, Kalimantan Tengah 73111"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Palangkaraya dimana?",
+    "answer":"Lokasinya di KM 4, Jl. RTA Milono No.425, Langkai, Kec. Pahandut, Kota Palangka Raya, Kalimantan Tengah 73111",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Palangkaraya",
+    "hospital_slug":"siloam-hospitals-palangka-raya",
+    "city":"Palangka Raya",
+    "province":"Kalimantan Tengah",
+    "address":"KM 4, Jl. RTA Milono No.425, Langkai, Kec. Pahandut, Kota Palangka Raya, Kalimantan Tengah 73111"
+  },
+  {
+    "question":"Alamat SHPR dimana?",
+    "answer":"Lokasinya di KM 4, Jl. RTA Milono No.425, Langkai, Kec. Pahandut, Kota Palangka Raya, Kalimantan Tengah 73111",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Palangkaraya",
+    "hospital_slug":"siloam-hospitals-palangka-raya",
+    "city":"Palangka Raya",
+    "province":"Kalimantan Tengah",
+    "address":"KM 4, Jl. RTA Milono No.425, Langkai, Kec. Pahandut, Kota Palangka Raya, Kalimantan Tengah 73111"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Purwakarta punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Purwakarta adalah SHPW atau Siloam Bungursari",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Purwakarta",
+    "hospital_slug":"siloam-hospitals-purwakarta",
+    "city":"Purwakarta",
+    "province":"Jawa Barat",
+    "address":"Jl. Raya Bungursari No.1, Cibening, Kec. Bungursari, Kabupaten Purwakarta, Jawa Barat 41181"
+  },
+  {
+    "question":"Apa nama lain Siloam Bungursari?",
+    "answer":"Nama lain Siloam Bungursari adalah Siloam Hospitals Purwakarta atau SHPW",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Purwakarta",
+    "hospital_slug":"siloam-hospitals-purwakarta",
+    "city":"Purwakarta",
+    "province":"Jawa Barat",
+    "address":"Jl. Raya Bungursari No.1, Cibening, Kec. Bungursari, Kabupaten Purwakarta, Jawa Barat 41181"
+  },
+  {
+    "question":"Apa itu SHPW?",
+    "answer":"Siloam Hospitals Purwakarta adalah kepanjangan dari SHPW",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Purwakarta",
+    "hospital_slug":"siloam-hospitals-purwakarta",
+    "city":"Purwakarta",
+    "province":"Jawa Barat",
+    "address":"Jl. Raya Bungursari No.1, Cibening, Kec. Bungursari, Kabupaten Purwakarta, Jawa Barat 41181"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Purwakarta dimana?",
+    "answer":"Lokasinya di Jl. Raya Bungursari No.1, Cibening, Kec. Bungursari, Kabupaten Purwakarta, Jawa Barat 41181",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Purwakarta",
+    "hospital_slug":"siloam-hospitals-purwakarta",
+    "city":"Purwakarta",
+    "province":"Jawa Barat",
+    "address":"Jl. Raya Bungursari No.1, Cibening, Kec. Bungursari, Kabupaten Purwakarta, Jawa Barat 41181"
+  },
+  {
+    "question":"Alamat SHPW dimana?",
+    "answer":"Lokasinya di Jl. Raya Bungursari No.1, Cibening, Kec. Bungursari, Kabupaten Purwakarta, Jawa Barat 41181",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Purwakarta",
+    "hospital_slug":"siloam-hospitals-purwakarta",
+    "city":"Purwakarta",
+    "province":"Jawa Barat",
+    "address":"Jl. Raya Bungursari No.1, Cibening, Kec. Bungursari, Kabupaten Purwakarta, Jawa Barat 41181"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Putera Bahagia punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Putera Bahagia adalah SHCB atau Siloam Harjamukti",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Putera Bahagia",
+    "hospital_slug":"rumah-sakit-putera-bahagia",
+    "city":"Cirebon",
+    "province":"Jawa Barat",
+    "address":"Jl. Ciremai Raya 114, Cirebon"
+  },
+  {
+    "question":"Apa nama lain Siloam Harjamukti?",
+    "answer":"Nama lain Siloam Harjamukti adalah Siloam Hospitals Putera Bahagia atau SHCB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Putera Bahagia",
+    "hospital_slug":"rumah-sakit-putera-bahagia",
+    "city":"Cirebon",
+    "province":"Jawa Barat",
+    "address":"Jl. Ciremai Raya 114, Cirebon"
+  },
+  {
+    "question":"Apa itu SHCB?",
+    "answer":"Siloam Hospitals Putera Bahagia adalah kepanjangan dari SHCB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Putera Bahagia",
+    "hospital_slug":"rumah-sakit-putera-bahagia",
+    "city":"Cirebon",
+    "province":"Jawa Barat",
+    "address":"Jl. Ciremai Raya 114, Cirebon"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Putera Bahagia dimana?",
+    "answer":"Lokasinya di Jl. Ciremai Raya 114, Cirebon",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Putera Bahagia",
+    "hospital_slug":"rumah-sakit-putera-bahagia",
+    "city":"Cirebon",
+    "province":"Jawa Barat",
+    "address":"Jl. Ciremai Raya 114, Cirebon"
+  },
+  {
+    "question":"Alamat SHCB dimana?",
+    "answer":"Lokasinya di Jl. Ciremai Raya 114, Cirebon",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Putera Bahagia",
+    "hospital_slug":"rumah-sakit-putera-bahagia",
+    "city":"Cirebon",
+    "province":"Jawa Barat",
+    "address":"Jl. Ciremai Raya 114, Cirebon"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Semarang punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Semarang adalah SHSR atau Siloam Peterongan",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Semarang",
+    "hospital_slug":"siloam-hospitals-semarang",
+    "city":"Semarang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Kompol Maksum No.296, Peterongan, Kec. Semarang Sel., Kota Semarang, Jawa Tengah 50242"
+  },
+  {
+    "question":"Apa nama lain Siloam Peterongan?",
+    "answer":"Nama lain Siloam Peterongan adalah Siloam Hospitals Semarang atau SHSR",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Semarang",
+    "hospital_slug":"siloam-hospitals-semarang",
+    "city":"Semarang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Kompol Maksum No.296, Peterongan, Kec. Semarang Sel., Kota Semarang, Jawa Tengah 50242"
+  },
+  {
+    "question":"Apa itu SHSR?",
+    "answer":"Siloam Hospitals Semarang adalah kepanjangan dari SHSR",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Semarang",
+    "hospital_slug":"siloam-hospitals-semarang",
+    "city":"Semarang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Kompol Maksum No.296, Peterongan, Kec. Semarang Sel., Kota Semarang, Jawa Tengah 50242"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Semarang dimana?",
+    "answer":"Lokasinya di Jl. Kompol Maksum No.296, Peterongan, Kec. Semarang Sel., Kota Semarang, Jawa Tengah 50242",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Semarang",
+    "hospital_slug":"siloam-hospitals-semarang",
+    "city":"Semarang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Kompol Maksum No.296, Peterongan, Kec. Semarang Sel., Kota Semarang, Jawa Tengah 50242"
+  },
+  {
+    "question":"Alamat SHSR dimana?",
+    "answer":"Lokasinya di Jl. Kompol Maksum No.296, Peterongan, Kec. Semarang Sel., Kota Semarang, Jawa Tengah 50242",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Semarang",
+    "hospital_slug":"siloam-hospitals-semarang",
+    "city":"Semarang",
+    "province":"Jawa Tengah",
+    "address":"Jl. Kompol Maksum No.296, Peterongan, Kec. Semarang Sel., Kota Semarang, Jawa Tengah 50242"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Sentosa punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Sentosa adalah SHST atau Siloam Duren Jaya",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Sentosa",
+    "hospital_slug":"siloam-hospitals-sentosa",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pahlawan No.60, RT.006\/RW.004, Aren Jaya, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17111"
+  },
+  {
+    "question":"Apa nama lain Siloam Duren Jaya?",
+    "answer":"Nama lain Siloam Duren Jaya adalah Siloam Hospitals Sentosa atau SHST",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Sentosa",
+    "hospital_slug":"siloam-hospitals-sentosa",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pahlawan No.60, RT.006\/RW.004, Aren Jaya, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17111"
+  },
+  {
+    "question":"Apa itu SHST?",
+    "answer":"Siloam Hospitals Sentosa adalah kepanjangan dari SHST",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Sentosa",
+    "hospital_slug":"siloam-hospitals-sentosa",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pahlawan No.60, RT.006\/RW.004, Aren Jaya, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17111"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Sentosa dimana?",
+    "answer":"Lokasinya di Jl. Pahlawan No.60, RT.006\/RW.004, Aren Jaya, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17111",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Sentosa",
+    "hospital_slug":"siloam-hospitals-sentosa",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pahlawan No.60, RT.006\/RW.004, Aren Jaya, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17111"
+  },
+  {
+    "question":"Alamat SHST dimana?",
+    "answer":"Lokasinya di Jl. Pahlawan No.60, RT.006\/RW.004, Aren Jaya, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17111",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Sentosa",
+    "hospital_slug":"siloam-hospitals-sentosa",
+    "city":"Bekasi",
+    "province":"Jawa Barat",
+    "address":"Jl. Pahlawan No.60, RT.006\/RW.004, Aren Jaya, Kec. Bekasi Tim., Kota Bks, Jawa Barat 17111"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Surabaya punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Surabaya adalah SHSB atau Siloam Gubeng",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Surabaya",
+    "hospital_slug":"siloam-hospitals-surabaya",
+    "city":"Surabaya",
+    "province":"Jawa Timur",
+    "address":"Jl. Raya Gubeng No.70, Gubeng, Kec. Gubeng, Kota SBY, Jawa Timur 60281"
+  },
+  {
+    "question":"Apa nama lain Siloam Gubeng?",
+    "answer":"Nama lain Siloam Gubeng adalah Siloam Hospitals Surabaya atau SHSB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Surabaya",
+    "hospital_slug":"siloam-hospitals-surabaya",
+    "city":"Surabaya",
+    "province":"Jawa Timur",
+    "address":"Jl. Raya Gubeng No.70, Gubeng, Kec. Gubeng, Kota SBY, Jawa Timur 60281"
+  },
+  {
+    "question":"Apa itu SHSB?",
+    "answer":"Siloam Hospitals Surabaya adalah kepanjangan dari SHSB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Surabaya",
+    "hospital_slug":"siloam-hospitals-surabaya",
+    "city":"Surabaya",
+    "province":"Jawa Timur",
+    "address":"Jl. Raya Gubeng No.70, Gubeng, Kec. Gubeng, Kota SBY, Jawa Timur 60281"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Surabaya dimana?",
+    "answer":"Lokasinya di Jl. Raya Gubeng No.70, Gubeng, Kec. Gubeng, Kota SBY, Jawa Timur 60281",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Surabaya",
+    "hospital_slug":"siloam-hospitals-surabaya",
+    "city":"Surabaya",
+    "province":"Jawa Timur",
+    "address":"Jl. Raya Gubeng No.70, Gubeng, Kec. Gubeng, Kota SBY, Jawa Timur 60281"
+  },
+  {
+    "question":"Alamat SHSB dimana?",
+    "answer":"Lokasinya di Jl. Raya Gubeng No.70, Gubeng, Kec. Gubeng, Kota SBY, Jawa Timur 60281",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Surabaya",
+    "hospital_slug":"siloam-hospitals-surabaya",
+    "city":"Surabaya",
+    "province":"Jawa Timur",
+    "address":"Jl. Raya Gubeng No.70, Gubeng, Kec. Gubeng, Kota SBY, Jawa Timur 60281"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals TB Simatupang punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals TB Simatupang adalah SHTB atau Siloam Cilandak",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals TB Simatupang",
+    "hospital_slug":"siloam-hospitals-tb-simatupang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. RA. Kartini No. 8, Cilandak Jakarta Selatan"
+  },
+  {
+    "question":"Apa nama lain Siloam Cilandak?",
+    "answer":"Nama lain Siloam Cilandak adalah Siloam Hospitals TB Simatupang atau SHTB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals TB Simatupang",
+    "hospital_slug":"siloam-hospitals-tb-simatupang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. RA. Kartini No. 8, Cilandak Jakarta Selatan"
+  },
+  {
+    "question":"Apa itu SHTB?",
+    "answer":"Siloam Hospitals TB Simatupang adalah kepanjangan dari SHTB",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals TB Simatupang",
+    "hospital_slug":"siloam-hospitals-tb-simatupang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. RA. Kartini No. 8, Cilandak Jakarta Selatan"
+  },
+  {
+    "question":"Alamat Siloam Hospitals TB Simatupang dimana?",
+    "answer":"Lokasinya di Jl. RA. Kartini No. 8, Cilandak Jakarta Selatan",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals TB Simatupang",
+    "hospital_slug":"siloam-hospitals-tb-simatupang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. RA. Kartini No. 8, Cilandak Jakarta Selatan"
+  },
+  {
+    "question":"Alamat SHTB dimana?",
+    "answer":"Lokasinya di Jl. RA. Kartini No. 8, Cilandak Jakarta Selatan",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals TB Simatupang",
+    "hospital_slug":"siloam-hospitals-tb-simatupang",
+    "city":"Jakarta Selatan",
+    "province":"DKI Jakarta",
+    "address":"Jl. RA. Kartini No. 8, Cilandak Jakarta Selatan"
+  },
+  {
+    "question":"Rumah sakit Siloam Hospitals Yogyakarta punya nama lain apa?",
+    "answer":"Nama lain Siloam Hospitals Yogyakarta adalah SHYG atau Siloam Demangan Gondokusuman",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Yogyakarta",
+    "hospital_slug":"rumah-sakit-siloam-yogyakarta",
+    "city":"Yogyakarta",
+    "province":"Daerah Istimewa Yogyakarta",
+    "address":"Jl. Laksda Adisucipto No.32-34, Demangan, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55221"
+  },
+  {
+    "question":"Apa nama lain Siloam Demangan Gondokusuman?",
+    "answer":"Nama lain Siloam Demangan Gondokusuman adalah Siloam Hospitals Yogyakarta atau SHYG",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Yogyakarta",
+    "hospital_slug":"rumah-sakit-siloam-yogyakarta",
+    "city":"Yogyakarta",
+    "province":"Daerah Istimewa Yogyakarta",
+    "address":"Jl. Laksda Adisucipto No.32-34, Demangan, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55221"
+  },
+  {
+    "question":"Apa itu SHYG?",
+    "answer":"Siloam Hospitals Yogyakarta adalah kepanjangan dari SHYG",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Yogyakarta",
+    "hospital_slug":"rumah-sakit-siloam-yogyakarta",
+    "city":"Yogyakarta",
+    "province":"Daerah Istimewa Yogyakarta",
+    "address":"Jl. Laksda Adisucipto No.32-34, Demangan, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55221"
+  },
+  {
+    "question":"Alamat Siloam Hospitals Yogyakarta dimana?",
+    "answer":"Lokasinya di Jl. Laksda Adisucipto No.32-34, Demangan, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55221",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Yogyakarta",
+    "hospital_slug":"rumah-sakit-siloam-yogyakarta",
+    "city":"Yogyakarta",
+    "province":"Daerah Istimewa Yogyakarta",
+    "address":"Jl. Laksda Adisucipto No.32-34, Demangan, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55221"
+  },
+  {
+    "question":"Alamat SHYG dimana?",
+    "answer":"Lokasinya di Jl. Laksda Adisucipto No.32-34, Demangan, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55221",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Hospitals Yogyakarta",
+    "hospital_slug":"rumah-sakit-siloam-yogyakarta",
+    "city":"Yogyakarta",
+    "province":"Daerah Istimewa Yogyakarta",
+    "address":"Jl. Laksda Adisucipto No.32-34, Demangan, Kec. Gondokusuman, Kota Yogyakarta, Daerah Istimewa Yogyakarta 55221"
+  },
+  {
+    "question":"Rumah sakit Siloam Sriwijaya Palembang punya nama lain apa?",
+    "answer":"Nama lain Siloam Sriwijaya Palembang adalah SHPL atau Siloam Ilir Bar. I",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Sriwijaya Palembang",
+    "hospital_slug":"siloam-sriwijaya-palembang",
+    "city":"Palembang",
+    "province":"Sumatera Selatan",
+    "address":"Jl. POM IX, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30137"
+  },
+  {
+    "question":"Apa nama lain Siloam Ilir Bar. I?",
+    "answer":"Nama lain Siloam Ilir Bar. I adalah Siloam Sriwijaya Palembang atau SHPL",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Sriwijaya Palembang",
+    "hospital_slug":"siloam-sriwijaya-palembang",
+    "city":"Palembang",
+    "province":"Sumatera Selatan",
+    "address":"Jl. POM IX, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30137"
+  },
+  {
+    "question":"Apa itu SHPL?",
+    "answer":"Siloam Sriwijaya Palembang adalah kepanjangan dari SHPL",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Sriwijaya Palembang",
+    "hospital_slug":"siloam-sriwijaya-palembang",
+    "city":"Palembang",
+    "province":"Sumatera Selatan",
+    "address":"Jl. POM IX, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30137"
+  },
+  {
+    "question":"Alamat Siloam Sriwijaya Palembang dimana?",
+    "answer":"Lokasinya di Jl. POM IX, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30137",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Sriwijaya Palembang",
+    "hospital_slug":"siloam-sriwijaya-palembang",
+    "city":"Palembang",
+    "province":"Sumatera Selatan",
+    "address":"Jl. POM IX, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30137"
+  },
+  {
+    "question":"Alamat SHPL dimana?",
+    "answer":"Lokasinya di Jl. POM IX, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30137",
+    "source":"faq_hospital",
+    "hospital_name":"Siloam Sriwijaya Palembang",
+    "hospital_slug":"siloam-sriwijaya-palembang",
+    "city":"Palembang",
+    "province":"Sumatera Selatan",
+    "address":"Jl. POM IX, Lorok Pakjo, Kec. Ilir Bar. I, Kota Palembang, Sumatera Selatan 30137"
+  }
+]

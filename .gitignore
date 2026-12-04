@@ -1,0 +1,28 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Precomputed embeddings (regenerate with POST /setup/load-from-file or notebook/test.ipynb)
+data/faq_collection_embeddings*.json
+
+# Raw scrape inputs used by notebook/preprocessing.ipynb
+notebook/dataset/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
